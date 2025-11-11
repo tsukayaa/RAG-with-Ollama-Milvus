@@ -1,0 +1,395 @@
+Source: Doc6_safe_compressed.pdf
+ExtractedWithOCR: False
+
+Overview of Sequencing Methods
+Eurasian J Med 2022; 54(Suppl. 1): S47-S56 Review
+Eren et al.
+Medical Biology
+54
+1
+DNA Sequencing Methods: From Past to Present
+Kübra Eren , Nursema Taktakoğlu , Ibrahim Pirim
+ABSTRACT
+Next-generation sequencing (NGS) is a highly effective genetic diagnostic test used in disease diagnosis.
+Although the Sanger method is used as the traditional method in genome studies, the use of NGS methods
+has been increasing with the development of technology. The foundation of next-generation sequencing was
+laid with the methods developed by Allan Maxam–Walter Gilbert and 2 Nobel laureates, Frederick Sanger.
+Initially, first-generation sequencing methods completed a certain part of the DNA with great efforts in a few
+days, while in today's technology, the entire DNA of even the most complex organisms is sequenced in 1 day.
+Second- and third-generation sequencing methods have been developed with improvements in cost, time,
+and accuracy of sequencing. The data obtained from these methods are interpreted with bioinformatics
+and contributed to the development of next-generation sequencing technology. These developments have
+increased the interest in studies on the relationship between next-generation sequencing and DNA or RNA
+depending on diseases. In this review, past and present methods of next-generation sequencing technologies
+are mentioned in detail and the difficulties and conveniences of these methods are reviewed.
+Keywords: DNA sequence, Next-generation sequencing, Illumina sequencing, Ion torrent sequencing
+Introduction
+DNA double helix structure was first explained by Watson and Crick. The first natural polynu-
+cleotide DNA sequence was announced in 1953. Due to the development of many sequencing
+techniques, the entire human genome was sequenced in 2003 as a result of the Human Genome
+Project.1 The goal of the Genome Project, a large-scale scientific initiative, is to investigate and
+evaluate the chemical sequence of the 50 000-100 000 genes that make up the human genome
+or the entire collection of all genetic material. The separation and examination of the genetic
+code included in DNA provide the basis for this huge project. Considering the size of the human
+genome, scientists must have developed new techniques for DNA analysis that can quickly,
+cheaply, and reliably analyze massive amounts of data. DNA sequencing methods requiring large-
+scale application have driven technology to both enhance capacity and decrease instrument size.
+Cite this article as: Eren K, Taktakoğlu N, Pirim I. This demand has prompted the creation of automated equipment that speeds up and lowers the
+DNA sequencing methods: From past to present.
+cost of biochemical processes connected to sequencing, enhances the analysis of these reactions,
+Eurasian J Med., 2022;54(Suppl. 1):S47-S56.
+and makes it simpler to enter the resulting data into databases.2 It was not possible for scientists
+Faculty of Medicine, Department of Medical
+Biology and Genetic, Izmir Katip Celebi at the time to sequence nearly a full gene because they could only sequence a few base pairs
+University, Izmir, Turkey per year. Despite difficulties in the sequencing process, the first complete genome sequencing
+Received: September 22, 2022 was completed with an explosion of RNA and DNA sequencing that improved procedures
+Accepted: November 18, 2022 and provided new data. This eventually gave rise to the Maxam and Gilbert chemical degrada-
+Publication Date: December 1, 2022
+tion DNA sequencing method, which physically separates terminally tagged DNA fragments by
+Corresponding author: Kübra Eren electrophoresis and chemically cleaves specific bases of those pieces.3 Maxam-Gilbert, called the
+E-mail: kubraeren1453@gmail.com
+first-generation sequencing method, is based on chemical fragmentation of DNA and imaging
+DOI 10.5152/eurasianjmed.2022.22280 with electrophoresis.1 Later, a new technique with higher simplicity, reliability, and a lower hazard-
+ous level was developed. It was simply called the Sanger sequencing method. Automated Sanger
+DNA sequencing with fluorescent dye labels predominated when the Human Genome Project
+Content of this journal is licensed under a Creative was finished in 2003.4 Sanger technique, which uses fewer chemicals and is less harmful, is still
+Commons Attribution 4.0 International License. regarded as the gold standard today.
+
+S48 •
+Eren et al. Overview of Sequencing Methods Eurasian J Med 2022; 54(Suppl. 1): S47-S56
+Sequencing methods should be inexpensive, on how NGS methods referring to modern piperidine added to the medium breaks the
+fast, accurate, and easy to implement. The inabil- high-throughput sequencing processes sequenc- chain of methylated DNA.10
+ity of first-generation sequencing to meet these ing methods actually developed and how they
+demands has led to new searches. The demand carried sequencing methods forward. The Maxam–Gilbert method is not routinely
+for less expensive and quicker sequencing tech- used in the laboratory due to various disad-
+niques has grown since the first human genome First-Generation DNA Sequencing vantages9 such as high toxicity because of the
+sequence was completed. Massively parallel First-generation DNA sequencing methods phosphate isotope and cutting chemical usage,
+sequencing techniques avoid the scalability issues consist of 2 methods: Maxam-Gilbert (chemi- difficulties analyzing sequences longer than 500
+with standard Sanger sequencing by construct- cal degradation) and Sanger (chain termination) bp, and errors during cleavage.11
+ing micro-reactors and/or anchoring the DNA methods which are based on the amplification
+molecules to be sequenced to solid surfaces or of template DNA and gel electrophoresis, Sanger Method
+beads. This enables millions of sequencing oper- emerged at approximately the same time, but The Sanger method, which was introduced by
+ations to occur simultaneously.1 After Sanger the completion times differ from each other. F. Sanger in 1977, is a method based on chain
+sequencing, next-generation sequencing (NGS) These techniques that are crucial for sequencing elongation termination, which is used in DNA
+represents a real revolution in sequencing tech- the human genome currently have a disadvan- sequencing with the help of polymerase and
+nology. A whole human genome may now be tage in terms of cost and time. special nucleotides.12,13 The elongation of the
+sequenced in a couple of days for less than chain is terminated by synthetic ddNTPs (dide-
+$1000, compared to many years and billions Maxam–Gilbert Method oxynucleoside triphosphate; ddCTP, ddTTP,
+of dollars for the first human genome's Sanger The Maxam–Gilbert method is a method based ddGTP, ddATP), which are the monomers of
+sequencing.4 Second-generation sequencing on chemical degradation introduced by Maxam the DNA chain added to the reaction.8,14,15 The
+methods, also referred to as NGS, were devel- and Gilbert in the late 1970s. The first step is to only difference between these ddNTPs and
+oped in response to this demand. The quality convert the DNA sample into a single strand. dNTPs (deoxynucleotide triphosphate; dCTP,
+of genome assemblies was greatly enhanced by The phosphate group in the DNA sequence dTTP, dGTP, dATP) is that they lack a hydroxyl
+the use of third-generation sequencers, which is removed with the help of alkaline phospha- group on the deoxyribose sugar's third carbon.15
+generate reads of previously unprecedented tase.7 Polynucleotide kinase then adds a radioac- Lack of hydroxyl causes polymerization to stop,
+sequence lengths. Field sequencing is additionally tive phosphate group (P32) to the single helical and thus, chain elongation is stopped because it
+made possible by quick sequencing and simple chain's 5' end.8 Millions of copies of the tem- cannot establish a bond with the 5' phosphate
+sample preparation.5 Millions of DNA fragments plate DNA are produced by polymerase chain of the following dNTP.8 Dideoxynucleoside tri-
+from a single sample are sequenced using the reaction (PCR). The replicated template DNA phosphates are designed for each nucleotide
+NGS technology known as massively parallel is cut into pieces by cutting on the base with separately. Since each base corresponds to a
+sequencing.6 To reduce the cost of sequencing base-specific chemicals.9 Four different chemi- different ddNTP reaction, the Sanger method
+and to enable the preparation, third-generation cals are used for each base (A, G, T, and C). As of DNA sequencing creates a total of 4 distinct
+single-molecule sequencing has been created. a result, the reaction is conducted in 4 different reactions for each base (Figure 1B). Template
+The procedures involved in generating libraries, tubes, 1 for each base. All tubes consist of base- DNA, polymerase, primer, ddNTP, and dNTP
+amplifying DNA, and sequencing that are part specific chemical and radioactively labeled tem- are all included in each tube.9,14 Unlike dNTPs
+of the second-generation sequencing method plate DNA. The reading of the DNA sequences added to the reaction, the concentration of
+are not necessary for the third-generation can be observed by placing the reactions on dif- ddNTPs should be lower.14 When the poly-
+sequencing approach. ferent strips of the gel with the help of electro- merase adds 1 ddNTP to the elongated thread,
+phoresis. The negatively charged DNA samples no additional base can be added and the elonga-
+As a result, in this review, the evolution of DNA are run on the gel with an electric current. To tion stops.9 In this reaction carried out in parallel,
+sequencing methods from the beginning to the see the bands, the gel is placed on an x-ray film. loading is made into a separate well (4 different
+present was discussed in detail. It was focused The part with the radio-labeled sequences lanes) for each ddNTP on the polyacrylamide
+darkens on the x-ray film. The position of the gel.8 In electrophoresis, the negative property
+bands that become visible will differ due to the of DNA is used and the positions of the DNA
+Main Points
+chemical cut of the DNA samples. Since the strands are determined.9 DNA strands trans-
+• Large-scale sequencing of genetic material of
+sequence with a short base length will run fast, ferred onto the gel form a ladder image when
+the human genome has been a subject of inter-
+est with the Human Genome Project. Therefore, the sequence is read from the bottom to the exposed to x-rays due to their different base
+next-generation sequencing technologies have up (Figure 1A).9 lengths. Since the shortest thread will advance
+been developed to analyze large amounts of data first, the reading is performed from the bot-
+quickly, reliably, and cost-effectively.
+In the Maxam–Gilbert procedure, the guanine tom up.13
+• The basis of genome sequencing was established
+base is cut using dimethyl sulfate, the cytosine
+with the first-generation sequencing method. This
+generation is based on 2 methods: chain termina- base is cut using hydrazine and sodium chloride, With the advancement of technology, the
+tion and chemical degradation. the guanine and adenine bases are cut together Sanger method has begun to be performed
+• Roche 454, Illumina, SOLiD, and Ion Torrent plat- using formic acid, and the cytosine and thymine with fluorescently labeled ddNTPs and capillary
+forms, which are second-generation sequencing bases are cut together using hydrazine.7,9,10 The electrophoresis.14 While it was necessary to set
+techniques, were needed to reduce the cost and
+chemicals mentioned above methylate their spe- up 4 different reactions for each base with the
+save time.
+cific bases. Only in high salt (NaCl) environment, old method, the reaction is carried out only in a
+• Third-generation sequencing methods have
+emerged as technology has advanced, and the hydrazine prevents methylation of the thymine single tube with fluorescently labeled ddNTPs.
+resulting data have been examined using bioinfor- base, thus making the distinction between thy- Each ddNTP is labeled with 4 different base-
+matics to reduce the error rate. mine and cytosine bases easier. In addition, hot specific fluorescent dyes.13 These fluorescently
+
+• S49
+Eurasian J Med 2022; 54(Suppl. 1): S47-S56 Eren et al. Overview of Sequencing Methods
+Figure 1. A-C. First-generation sequencing methods; (A) the basic principle of Maxam–Gilbert sequencing method, (B) schematic representation of the old
+Sanger method, (C) the new Sanger method in its simple form (G: guanine, A: adenine, C: cytosine, T: thymine, P: phosphate, P32: radioactive isotope of
+phosphorus, ddNTPs: dideoxynucleoside triphosphate, dNTPs: deoxyribonucleotide triphosphate, PCR: polymerase chain reaction).
+
+S50 •
+Eren et al. Overview of Sequencing Methods Eurasian J Med 2022; 54(Suppl. 1): S47-S56
+labeled ddNTPs provide information about the Second-Generation Sequencing streptavidin, 3'-deficient recombinant DNA
+lastly added base to the DNA strand. By capil- Second-generation sequencing technology polymerase, and luciferase. 5'exonuclease activ-
+lary gel electrophoresis, DNA fragments are allows for the rapid sequencing of whole ity (read-out evidence) and luminescence detec-
+sorted by size difference. The fluorescent dye genome. For this NGS, there are several differ- tion bring the process to a close.20
+at the terminator of ddNTPs on the last bases ent kits and equipment possibilities. These tools
+of the DNA sequences undergoing electropho- and kits are designed to make the procedures The 400-600 bp DNA fragments from the
+resis glows with a laser. Fluorescent detection cost-effective and time-saving. As second-gen- sequencing sample should be divided into librar-
+occurs through spectral detectors called charge- eration novel sequencing techniques, it makes ies by adding adapter sequences to both ends.21
+coupled device (CCD).15 Software is required to use of the Roche 454, Illumina, SOLİD, and Ion During the library-building process, PCR ampli-
+interpret and analyze sequences (Figure 1C).16 Torrent platforms. fication by DNA polymerase lengthens each
+DNA fragment in the sample as nucleotides are
+The Sanger sequencing method is still valid Roche 454 Method added.22 In this method, each nucleotide must be
+today. According to the Maxam–Gilbert The Roche/454 GLS FLX Titanium instrument added one by one to the reaction. Each amplifi-
+method, the use of hazardous chemicals and uses a platform known as pyrosequencing. cation reaction occurs in a well containing a sin-
+radioactive materials is limited. Therefore, it Emulsion PCR and the subsequent pyrophos- gle DNA molecule in the form of a nanosphere
+is a less toxic method. The automated Sanger phate detection technique are the foundations or bead, oligonucleotides, or probes attached
+method is the most commonly used one among of Roche/454 pyrosequencing.18 Nyrén et al19 to its surface, a polymerase, and other essential
+DNA sequencing methods.17 The sequence syn- introduced the pyrosequencing concept for the elements (dNTPs, buffer, MgCl, primers). The
+2
+thesized in this method constitutes the comple- first time in 1997. It is a continuing procedure adapter sequences on the DNA fragments are
+ment of the target sequence. that combines magnetic beads covered with complementary to the sequence of the probes.
+Only 1 DNA molecule can exist in each well for
+there to be a clonal amplification associated with
+each well. After library creation, the finished
+emulsion is placed in a picotiter plate (PTP). In
+each of the 100 000 wells that are individually
+observed during the pyrosequencing procedure,
+PTP only supplies 1 bead. Each well's data will be
+produced for a different DNA sequence. This
+procedure is called emulsion PCR (Figure 2).
+Illumina Method
+Illumina acquired the Solexa Genome Analyzer
+and commercialized it in 2007, and today, the
+HiSeq and MiSeq platforms in particular are the
+most successful sequencing system on the mar-
+ket. The amplified template DNA for sequenc-
+ing creates miniature colonies called polonies by
+bridging PCR.16
+In order to sequence data, Illumina uses revers-
+ible dyes. When added to DNA strands, these
+colors make it possible to recognize nucleotides.
+The blocking group and fluorescence with a
+distinct color for each nucleotide are revealed
+when the nucleotide binds. To create DNA frag-
+ment clusters, the adaptor segments are joined
+to single strands and put in the flow cell. Bridge
+amplification is then carried out.20 The 4 types of
+nucleotides (A/T/C/G) are introduced, and each
+is fluorescently labeled with a different color.
+The unincorporated nucleotides are washed
+away as the 4 nucleotides compete for binding
+sites on the template DNA to be sequenced.
+Each synthesis is followed by the use of a laser
+to eliminate the fluorescent probe and blocking
+group. The subsequent cycle starts when 1 of
+the 4 bases develops a measurable fluorescent
+Figure 2. Principle of Roche 454 method (G: guanine, A: adenine, C: cytosine, T: thymine, dNTPs:
+color distinct to it that allows for sequence
+deoxyribonucleotide triphosphate, ATP: adenosine triphosphate, AMP: adenosine monophosphate,
+identification. Up until the DNA molecule is
+dNMP: deoxyribonucleoside monophosphate, APS: adenosine 5′-phosphosulfate sodium salt,
+PPİ: pyrophosphate, Pi: phosphatase, hv: emission of light). sequenced, this process continues (Figure 3).
+
+• S51
+Eurasian J Med 2022; 54(Suppl. 1): S47-S56 Eren et al. Overview of Sequencing Methods
+Figure 3. Library preparation and Illumina method (G: guanine, A: adenine, C: cytosine, T: thymine).
+Scale differences between HiSeq and MiSeq plate. The amplified fragments are sequenced there is enough data to make up for any gaps in
+technologies are substantial. In 10.8 days run, using DNA ligase. These base pairs are found on the sequence (Figure 4A).
+the HiSeq2000 produces more than 50 Gb of two-base coded probes that have been specially
+data and 1.6 billion base 100 dual-ended reads. created. These sensors are a mixture composed Five different primers are used in the solid
+MiSeq, in comparison, generates 1.5 Gb every of an identifier base pair, a fluorescent molecule, method. The base at the end of the primer
+day from 5 million 150-base paired-end reads and certain base components. Four distinct col- is reduced by 1, completing the sequence in
+and is intended for trials that last only 1 day.16 ors are defined to symbolize each base pair. The 5 cycles. The reason why there are 5 cycles is
+probe with the correct base pair is added to the for the detection of degenerate bases in the
+Compared to conventional sequencing tech- sequence and bound to the primer by the ligase prepared probes in other cycles. While design-
+niques like Sanger sequencing, the Illumina during the first cycle after the primer has been ing the primer, the first base of the sequence
+approach has some advantages. Multiple connected to the adapter. The fluorescent lights is determined by the last base of the primer.
+sequences can be quickly sequenced at once and the camera show the light as a result of bind- It is known that the last base of the primer is
+using Illumina sequencing. Furthermore, unlike ing. Following the removal of unbound probes, adenine. Considering the color scale table, the
+pyrosequencing, which requires expensive imaging of the fluctuating fluorescence that dis- second base is determined by looking at the
+enzymes, this approach just employs DNA tinguishes the bound probe is completed. The base corresponding to the color of the first
+polymerase.16 With a 0.1% error rate, Illumina's sequential ligation cycle is restarted when the base (adenine). The first base of the other
+reversible terminator technology and paired-end fluorescent dye has been removed.21 probe, which is in line with the second base, is
+sequencing make it the most accurate base-by- determined. The same process continues for
+base sequencing method available.23 Sequence The newly generated sequence, together the others, and the DNA sequence is com-
+data outperforms most other systems in terms with the primer, is entirely discarded, and the pleted (Figure 4B). Solid sequencing method can
+of throughput, read length, cost, and run time. preceding procedures are started over with be used in whole-genome sequencing, targeted
+a new primer. New primer is attached to the region sequencing, and analysis of gene expres-
+Solid Method main adapter that was previously handed to sions and small RNAs.
+The ligation sequencing-based platform solid the medium one base back. The binding order
+method was purchased by Applied Biosystems in their detectors has been changed this time, Solid method can complete a single run in
+in 2006. A high rating of 99.85% indicates that which has resulted in various glow colors, 7 days and generate 30 Gb of data in that
+the data collected through this platform's filter- because all of these other identifying base pairs time. Unfortunately, its main drawback is that
+ing is accurate.20 bind one base back (n-1). During this time, read lengths are short and unsuitable for many
+the fluorescent color has been changing due applications.
+This technique also uses the Roche 454 emulsion to the new base pair. The nucleic acids deter-
+PCR method, which uses tiny magnetic beads. mine according to this alteration. The known Ion Torrent Method
+When the DNA library is finished using PCR, sequence is gradually completed with each cycle A primary base is shifted back in this method in
+the magnetic beads are affixed to a glass flow cell by shifting back the main base, and after 5 cycles, each cycle, making the known sequence a little
+
+S52 •
+Eren et al. Overview of Sequencing Methods Eurasian J Med 2022; 54(Suppl. 1): S47-S56
+Figure 4. A,B. Solid Sequencing Method; (A) Stages of Solid method, (B) Analysis of DNA sequence with Solid method (G: guanine, A: adenine, C:
+cytosine, T: thymine, x: first base, y: second base, n: degenerate bases, z: universal bases, primer(n): GCGTAACGTAATGCTA).
+
+• S53
+Eurasian J Med 2022; 54(Suppl. 1): S47-S56 Eren et al. Overview of Sequencing Methods
+bit more complete at each step. After 5 cycles, and the ion sensor, allowing for the recording of without fragmenting the DNA (as a single mol-
+there are enough information to fill in any gaps very minute voltage changes caused by nucleo- ecule).14,20,27 Third-generation DNA sequenc-
+in the sequence. There are 5 ligation cycles in tide addition during DNA synthesis sequenc- ing methods are divided into two techniques
+total. A reliable approach for sequencing can be ing. One by one, dNTPs are inserted into the as Pacific Bioscience and Oxford Nanopore
+applied to small RNA and gene expression anal- wells. Unlabeled dNTPs are cleaned one after Technology.
+yses, whole-genome sequencing, and targeted the other. Hydrogen ions are released as dNTP,
+region sequencing.24 which is complementary to the incoming nucle- Pacific Bioscience Method
+otide and is added to the chain. The pH of the Pacific Biosciences' PacBio method, which was
+This optics-based technique gathers photons solution varies as the H protons are released in released at the end of 2010, is a single mol-
+from genome sequences and information on direct proportion to the quantity of nucleotides ecule real-time (SMRT)-based method.14-16 It is
+the appearance of the genome's base pairs. (Figure 5).21 a method used to read long-dimensional DNA
+Conductive metals and software are com- sequences by making use of the components
+bined in Ion Torrent (CMOS). Thus, the surface The system’s primary drawback is difficulty necessary for DNA synthesis.27 In addition, the
+potential change of the metal oxide sensitive reading homopolymer extensions and repeats. duration of preliminary preparation method is
+layer is stimulated and the potential of the ter- Its main advantages seem to be relatively lon- shorter than the other methods. The method
+minal changes.21 ger read lengths, more flexible workflow, more involves inserting hairpin-shaped sequences
+reduced time, and a more affordable price than known as “SMRTbell” at the beginning and end
+With the help of particular adapter sequences, those provided by other platforms. of a double-stranded DNA sample. Thanks
+fragmented DNA is joined to microbeads. to these sequences, the DNA becomes a cir-
+Emulsion PCR beads are placed in a “chip” that Third-Generation DNA Sequencing cular sequence and minimizes base errors
+has a million micro-wells, 1 bead in each one. With the increasing use of DNA sequencing with long repetitive readings. The SMRTbell
+A microchip with flow cells and electrical sen- methods, new technological developments are embedded DNA binds to polymerases that
+sors below the cells hosts the sequencing reac- needed. Although first- and second-generation are immobilized to the base of a chip made of
+tion. Each nucleotide is incorporated and turned sequencing methods are revolutionary for zero mode waveguides (ZMW) technology.15,28
+into an electrical signal. Protons are found using DNA sequencing, they need to be improved In contrast to conventional DNA sequencing
+a semiconductor sensor that is ion-sensitive. in many aspects such as time, cost, and error techniques, which sequence DNA by wrap-
+A voltage signal proportional to pH is created rate. As a result of these searches, third-gen- ping the polymerase around the DNA, this
+from the sensor. Protons are found using a eration sequencing methods with longer read technique sequences DNA by immobilizing
+semiconductor and ion-sensitive semiconduc- length, low cost and faster sequencing have the polymerase to the well's bottom.27 There
+tor sensor. The sensor converts the pH fluctua- been developed.25,26 The distinguishing fea- are thousands of picoliter ZMW wells on the
+tions in the well into a voltage signal. Each well is tures of the method are the fact that it doesn’t chip and each well contains only 1 polymerase.
+integrated into the ion-sensitive layer of the chip need amplification and allows real-time analysis Thus, a single DNA molecule is attached to only
+Figure 5. Ion Torrent sequencing and ion reporter (G: guanine, A: adenine, C: cytosine, T: thymine).
+
+S54 •
+Eren et al. Overview of Sequencing Methods Eurasian J Med 2022; 54(Suppl. 1): S47-S56
+Figure 6. A,B. Third Generation Sequencing Methods; (A) the basic principle of PacBio sequencing method, (B) the Oxford nanopore technology method
+in its simple form (dsDNA: double-stranded DNA, SMRT: single molecule real-time, ZMW: zero mode waveguide, G: guanine, A: adenine, C: cytosine, T:
+thymine, pA: picoampere).
+1 well and can be analyzed in real-time. As the the DNA, a differently colored glow appears cleavage of the nucleotide-bound fluorescent
+fluorescently labeled dNTP is incorporated into for each base.15,20,28 The signal ends with the dye pyrophosphate by the polymerase.25 Imaging
+
+• S55
+Eurasian J Med 2022; 54(Suppl. 1): S47-S56 Eren et al. Overview of Sequencing Methods
+takes place instantaneously for each base added analysis takes place without a secondary sig- 2. Collins FS, Patrinos A, Jordan E, Chakravarti A,
+to the DNA.16 An optical system with green nal such as fluorescence, pH, or color. Since it Gesteland R, Walters LR. New goals for the U.S.
+and red lasers at the bottom of the ZMW con- does not need an enzyme like polymerase, it Human Genome Project: 1998-2003. Science.
+tinuously observes the radiations in milliseconds. can sequence without exposure to high tem- 1998;282(5389):682-689. [CrossRef]
+3. Doğan M, Eröz R, Yüce H, Özmerdivenli R. Yeni
+This process takes place in other wells simul- peratures. In addition, since it does not require
+Nesil Dizileme (YND) Hakkında Bilinenler (Lit-
+taneously and in parallel. ZMW ensures that amplification, there is no long sample prepara-
+eratür Taraması) The Known about Next-Gen-
+the light is distorted exponentially. As a result, tion step.20 In addition to being crucial for DNA
+eration Sequencing (NGS). Rev Literat.
+fluorescent light only illuminates the well's bot- sequencing, ONT is also crucial for character-
+2017;19(1):27-30.
+tom and does not diffuse into neighboring wells izing RNAs, proteins, peptides, polymers, medi- 4. Zhong Y, Xu F, Wu J, Schubert J, Li MM. Applica-
+(Figure 6A).15,16 cines, and macromolecules.29 The disadvantage tion of next generation sequencing in laboratory
+of ONT is that the bioinformatics algorithm has medicine. Ann Lab Med. 2021;41(1):25-43.
+In addition to DNA sequencing, this method can difficulty processing the obtained data.26 [CrossRef]
+detect epigenetic modifications and structural 5. Bleidorn C. Third generation sequencing: tech-
+changes in the DNA sequence.16,20 Single mol- Future Approaches nology and its potential impact on evolutionary
+biodiversity research. Syst Biodivers. 2016;14(1):1-
+ecule real time sequencing, which is still in devel- Many complex diseases, including cancer, have
+8.[CrossRef]
+opment, is the most commonly used platform been diagnosed and treated using sequencing
+6. Reis-Filho JS. Next-generation sequencing. Breast
+among third-generation sequencing methods.8 techniques. Although methods such as reverse
+Cancer Res. 2009;11(Suppl 3):S12. [CrossRef]
+With the use of SMRTbell, the PacBio method transcription PCR (RT-PCR), fluorescence in 7. Maxam AM, Gilbert W. A new method for
+showed its difference compared to other meth- situ hybridization (FISH), and immunohisto- sequencing DNA (DNA chenistry/dimethyl sul-
+ods. While this method sorts quickly, it has a chemistry are used in the diagnosis of diseases, fate cleav age/h ydraz ine/p iperi dine) . Biochemistry.
+high error rate. The control of this problem is sequencing methods have a greater advan- 1977;74(2):560-564.
+provided by reading the same sequence more tage. Sequencing methods can pave the way 8. Heather JM, Chain B. The sequence of sequenc-
+than once and evaluating similar templates.16 for new perspectives in disease diagnosis and ers: the history of sequencing DNA. Genomics.
+2016;107(1):1-8. [CrossRef]
+The reading time varies depending on the length treatment. Genetic variants that are currently
+9. Hardin SH. DNA sequencing. Encycl Life Sci.
+of the DNA but ranges from 0.5 to 4 hours.25 unknown can be identified by sequencing. In
+2001;291:1304-1351.
+order to find alternative treatment methods,
+10. Rubin CM, Schmid CW. Pyrimidine-specific
+Oxford Nanopore Technology Method changes in DNA, RNA, or protein levels can chemical reactions useful for DNA sequencing.
+Another of the third-generation DNA sequenc- be examined by sequencing methods, muta- Nucleic Acids Res; 1980;8:4613-4619.
+ing methods is the Oxford nanopore technol- tions in cancer signaling pathways or repair 11. Franc LTC, Carrilho E, Kist TBL. A review of
+ogy (ONT) method developed by Oxford mechanisms can be detected, and genetic pro- DNA sequencing techniques. Q Rev Biophys.
+Nanopore Technologies. Despite the fact that files of individuals can be narrowed by compar- 2003;35:169-200.
+this concept was first proposed in 1990, it has ing transcriptome readings of genetic materials 12. Sanger F, Nicklen S, Coulson AR. DNA sequencing
+just recently been commercially available.27 obtained from patients and healthy individuals. with chain-terminating inhibitors. Proc Natl Acad
+Sci U S A. 1977;74(12):5463-5467. [CrossRef]
+This technique theoretically has a much lower As a result, the disease can be diagnosed early
+13. McCombie WR, McPherson JD, Mardis ER.
+mistake rate because it does not involve the on, paving the way for personalized treatment
+Next-generation sequencing technologies. Cold
+use of enzymes, amplification, or fluorescently methods.
+Spring Harb Perspect Med. 2019;9(11).
+tagged nucleotides. For this method, an arti- [CrossRef]
+ficial nanopore embedded in the membrane Multiple sequencing methods have been intro- 14. Bruijns B, Tiggelaar R, Gardeniers H. Massively
+with an electric current (100 pA-100 mV) is duced to date. These sequencing methods dif- parallel sequencing techniques for forensics: a
+needed.20 This nanopore is formed by alpha- fer in terms of read speed, accuracy, and cost. review. Electrophoresis. 2018;39(21):2642-2654.
+hemolysin (αHL), a 33 kD protein derived from Since DNA is a long material, the time, cost, [CrossRef]
+Staphylococcus aureus.17 Before the DNA can be and required storage space of the sequencing 15. Garrido-Cardenas JA, Garcia-Maroto F, Alvarez-
+sequenced, the polyA tail-containing adapter method increase proportionally. Bermejo JA, Manzano-Agugliaro F. DNA
+sequencing sensors: an overview. Sensors (Basel).
+sequence needs to be introduced into it. The
+2017;17(3). [CrossRef]
+adapter sequence is recognized and transported Peer-review: Externally peer-reviewed.
+16. Slatko BE, Gardner AF, Ausubel FM. Overview
+to the nanopore by a motor protein. Once the
+of next generation sequencing technologies. Curr
+nanopore detects the adapter sequence, DNA Author Contributions: Concept – K.E., N.T.; Design –
+Protoc Mol Biol. 2018;122(1):e59. [CrossRef]
+İ.P.; Supervision – İ.P.; Data Collection and/or
+begins to pass through the nanopore as a single 17. Dönmez D, Şimşek Ö, Yeni Nesil AK Y. DNA
+Processing – K.E., N.T.; Literature Review – K.E., N.T.;
+strand. Since DNA is negatively charged, DNA Dizileme Teknolojileri ve Bitkilerde kullanımı.
+Writing Manuscript – K.E., N.T.; Critical Review – İ.P.
+moves through the nanopore with the ionic Türk Bilim Derlemeler Derg. 2015;8(1):30.
+current passing through the membrane. Each 18. Salmaninejad A, Motaee J, Farjami M, Alima-
+Declaration of Interests: The authors have no con-
+of the bases that make up the genetic material rdani M, Esmaeilie A, Pasdar A. Next-generation
+flicts of interest to declare.
+will create a different interruption in the ionic sequencing and its application in diagnosis of
+retinitis pigmentosa. Ophthal Genet.
+current. The characterization of the molecule
+Funding: The authors declared that this study has
+2019;40(5):393-402. [CrossRef]
+passing through the nanopore according to the received no financial support.
+19. Nyrén P. 1-the history of Pyrosequencing ®.
+interruption of the current is carried out by the
+Pyrosequencing Protocols [internet]. In: Sharon M,
+algorithm (Figure 6B).29 References ed. 2007. NJ: Humana Press. [CrossRef]
+1. Behjati S, Tarpey PS. What is next generation 20. Liu L, Li Y, Li S, et al. Comparison of next-gen-
+The advantage of ONT over other methods is sequencing? Arch Dis Child Educ Pract Ed. eration sequencing systems. J Biomed Biotechnol.
+that it can read in a short time. In this method, 2013;98(6):236-238. [CrossRef] 2012;2012:251364. [CrossRef]
+
+S56 •
+Eren et al. Overview of Sequencing Methods Eurasian J Med 2022; 54(Suppl. 1): S47-S56
+21. Escalante AE, Jardón Barbolla LJ, Ramírez-Bara- 24. Üstek D, Abacı N, Sırma S, Çakiris A. Yeni Nesil 27. Athanasopoulou K, Boti MA, Adamopoulos PG,
+hona S, Eguiarte LE. The study of biodiversity in DNA Dizileme. Deney Tıp Araştırmalar. Derg. Skourou PC, Scorilas A. Third-generation
+the era of massive sequencing. Rev Mex Biodivers. 2022;1(1):11. sequencing: the spearhead towards the radical
+2014;85(4):1249-1264. [CrossRef] 25. Rhoads A, Au KF. PacBio sequencing and its transformation of modern genomics. Life (Basel).
+22. Balzer S, Malde K, Lanzén A, Sharma A, Jonassen I. applications. Genomics Proteomics Bioinformatics. 2021;12(1). [CrossRef]
+Characteristics of 454 Pyrosequencing data-ena- 2015;13(5):278-289. [CrossRef] 28. Pareek CS, Smoczynski R, Tretyn A. Sequencing
+bling realistic simulation with Flowsim. Bioinformat- 26. Mohammadi MM, Bavi O. DNA sequencing: an technologies and genome sequencing. J Appl
+ics. 2010;26(18):i420-i425. [CrossRef] overview of solid-state and biological nanopore- Genet. 2011;52(4):413-435. [CrossRef]
+23. Hu T, Chitnis N, Monos D, Dinh A. Next-gener- based methods. Biophys Rev. 2022;14(1):99-110. 29. Feng Y, Zhang Y, Ying C, Wang D, Du C. Nano-
+ation sequencing technologies: an overview. Hum [CrossRef] pore-based fourth-generation DNA sequencing
+Immunol. 2021;82(11):801-811. [CrossRef] technology. Genomics Proteomics Bioinformatics.
+2015;13(1):4-16. [CrossRef]

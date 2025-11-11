@@ -1,0 +1,41 @@
+{
+  "generated_at": "2025-11-08T18:07:55.887473Z",
+  "files": {
+    "Doc1_safe.jsonl": {
+      "npy": "data\\processed\\embeddings\\Doc1_safe_embeddings.npy",
+      "metadata": "data\\processed\\embeddings\\Doc1_safe_metadata.jsonl",
+      "upsert_payload": "data\\processed\\upsert_payloads\\Doc1_safe_upsert.jsonl"
+    },
+    "Doc2_safe.jsonl": {
+      "npy": "data\\processed\\embeddings\\Doc2_safe_embeddings.npy",
+      "metadata": "data\\processed\\embeddings\\Doc2_safe_metadata.jsonl",
+      "upsert_payload": "data\\processed\\upsert_payloads\\Doc2_safe_upsert.jsonl"
+    },
+    "Doc3_safe.jsonl": {
+      "npy": "data\\processed\\embeddings\\Doc3_safe_embeddings.npy",
+      "metadata": "data\\processed\\embeddings\\Doc3_safe_metadata.jsonl",
+      "upsert_payload": "data\\processed\\upsert_payloads\\Doc3_safe_upsert.jsonl"
+    },
+    "Doc4(optional).jsonl": {
+      "npy": "data\\processed\\embeddings\\Doc4(optional)_embeddings.npy",
+      "metadata": "data\\processed\\embeddings\\Doc4(optional)_metadata.jsonl",
+      "upsert_payload": "data\\processed\\upsert_payloads\\Doc4(optional)_upsert.jsonl"
+    },
+    "Doc5_safe.jsonl": {
+      "npy": "data\\processed\\embeddings\\Doc5_safe_embeddings.npy",
+      "metadata": "data\\processed\\embeddings\\Doc5_safe_metadata.jsonl",
+      "upsert_payload": "data\\processed\\upsert_payloads\\Doc5_safe_upsert.jsonl"
+    },
+    "Doc6_safe_compressed.jsonl": {
+      "npy": "data\\processed\\embeddings\\Doc6_safe_compressed_embeddings.npy",
+      "metadata": "data\\processed\\embeddings\\Doc6_safe_compressed_metadata.jsonl",
+      "upsert_payload": "data\\processed\\upsert_payloads\\Doc6_safe_compressed_upsert.jsonl"
+    },
+    "Doc7_safe.jsonl": {
+      "npy": "data\\processed\\embeddings\\Doc7_safe_embeddings.npy",
+      "metadata": "data\\processed\\embeddings\\Doc7_safe_metadata.jsonl",
+      "upsert_payload": "data\\processed\\upsert_payloads\\Doc7_safe_upsert.jsonl"
+    }
+  },
+  "total_files": 7
+}

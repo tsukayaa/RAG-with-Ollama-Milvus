@@ -1,0 +1,493 @@
+Source: Doc5_safe.pdf
+ExtractedWithOCR: False
+
+Genomics107(2016)1–8
+ContentslistsavailableatScienceDirect
+Genomics
+journal homepage: www.elsevier.com/locate/ygeno
+Review
+The sequence of sequencers: The history of sequencing DNA
+⁎
+JamesM.Heather ,BenjaminChain
+DivisionofInfection&Immunity,UCLCruciformBuilding,GowerStreet,London,UnitedKingdom
+a r t i c l e i n f o a b s t r a c t
+Articlehistory: Determiningtheorderofnucleicacidresiduesinbiologicalsamplesisanintegralcomponentofawidevarietyof
+Received4August2015 researchapplications.Overthelastfiftyyearslargenumbersofresearchershaveappliedthemselvestothepro-
+Receivedinrevisedform1November2015 ductionoftechniquesandtechnologiestofacilitatethisfeat,sequencingDNAandRNAmolecules.Thistime-scale
+Accepted6November2015
+haswitnessedtremendouschanges,movingfromsequencingshortoligonucleotidestomillionsofbases,from
+Availableonline10November2015
+strugglingtowardsthedeductionofthecodingsequenceofasinglegenetorapidandwidelyavailablewholege-
+nomesequencing.Thisarticletraversesthoseyears,iteratingthroughthedifferentgenerationsofsequencing
+Keywords:
+technology,highlightingsomeofthekeydiscoveries,researchers,andsequencesalongtheway.
+DNA
+RNA ©2015TheAuthors.PublishedbyElsevierInc.ThisisanopenaccessarticleundertheCCBYlicense
+Sequencing (http://creativecommons.org/licenses/by/4.0/).
+Sequencer
+History
+Contents
+1. Introduction . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 1
+2. First-generationDNAsequencing . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 1
+3. Second-generationDNAsequencing . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3
+4. Third-generationDNAsequencing . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5
+5. Conclusions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 6
+References . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 6
+1.Introduction 2.First-generationDNAsequencing
+“...[A]knowledgeofsequencescouldcontributemuchtoourunder- WatsonandCrickfamouslysolvedthethree-dimensionalstructure
+standingoflivingmatter.” of DNA in 1953, working from crystallographic data produced by
+[FrederickSanger[1]] RosalindFranklinandMauriceWilkins[2,3],whichcontributedtoa
+conceptualframeworkforbothDNAreplicationandencodingproteins
+innucleicacids.However,theabilityto‘read’orsequenceDNAdidnot
+Theorderofnucleicacidsinpolynucleotidechainsultimatelycon-
+followforsometime.Strategiesdevelopedtoinferthesequenceofpro-
+tainstheinformationforthehereditaryandbiochemicalpropertiesof
+teinchainsdidnotseemtoreadilyapplytonucleicacidinvestigations:
+terrestriallife.Thereforetheabilitytomeasureorinfersuchsequences
+DNAmoleculesweremuchlongerandmadeoffewerunitsthatwere
+isimperativetobiologicalresearch.Thisreviewdealswithhowre-
+moresimilartooneanother,makingithardertodistinguishbetween
+searchersthroughouttheyearshaveaddressedtheproblemofhowto
+them[4].Newtacticsneededtobedeveloped.
+sequenceDNA,andthecharacteristicsthatdefineeachgenerationof
+Initialeffortsfocusedonsequencingthemostreadilyavailablepop-
+methodologiesfordoingso.
+ulationsofrelativelypureRNAspecies,suchasmicrobialribosomalor
+transferRNA,orthegenomesofsingle-strandedRNAbacteriophages.
+Notonlycouldthesebereadilybulk-producedinculture,buttheyare
+alsonotcomplicatedbyacomplementarystrand,andareoftenconsid-
+⁎ Correspondingauthor. erablyshorterthaneukaryoticDNAmolecules.Furthermore,RNase
+E-mailaddress:James.Heather.10@ucl.ac.uk(J.M.Heather).
+enzymesabletocutRNAchainsatspecificsiteswerealreadyknown
+http://dx.doi.org/10.1016/j.ygeno.2015.11.003
+0888-7543/©2015TheAuthors.PublishedbyElsevierInc.ThisisanopenaccessarticleundertheCCBYlicense(http://creativecommons.org/licenses/by/4.0/).
+
+2 J.M.Heather,B.Chain/Genomics107(2016)1–8
+andavailable.Despitetheseadvantages,progressremainedslow,as
+thetechniquesavailabletoresearchers–borrowedfromanalytical
+chemistry–wereonlyabletomeasurenucleotidecomposition,and
+notorder[5].However,bycombiningthesetechniqueswithselective
+ribonucleasetreatmentstoproducefullyandpartiallydegradedRNA
+fragments[6](andincorporatingtheobservationthatRNAcontained
+adifferentnucleotidebase[7]),in1965RobertHolleyandcolleagues
+wereabletoproducethefirstwholenucleicacidsequence,thatof
+alaninetRNAfromSaccharomycescerevisiae[8].Inparallel,FredSanger
+andcolleaguesdevelopedarelatedtechniquebasedonthedetectionof
+radiolabelledpartial-digestionfragmentsaftertwo-dimensionalfrac-
+tionation[9],whichallowedresearcherstosteadilyaddtothegrowing
+poolofribosomalandtransferRNAsequences[10,11,12,13,14].Itwas
+alsobyusingthis2-DfractionationmethodthatWalterFiers'laboratory
+wasabletoproducethefirstcompleteprotein-codinggenesequencein
+1972,thatofthecoatproteinofbacteriophageMS2[15],followedfour
+yearslaterbyitscompletegenome[16].
+Itwasaroundthistimethatvariousresearchersbegantoadapttheir
+methodsinordertosequenceDNA,aidedbytherecentpurificationof
+bacteriophageswithDNAgenomes,providinganidealsourcefortesting
+newprotocols.MakinguseoftheobservationthatEnterobacteriaphage
+λpossessed5′overhanging‘cohesive’ends,RayWuandDaleKaiser
+usedDNApolymerasetofilltheendsinwithradioactivenucleotides,
+supplyingeachnucleotideoneatatimeandmeasuringincorporation
+todeducesequence[17,18].Itwasnotlongbeforethisprinciplewas
+generalizedthroughtheuseofspecificoligonucleotidestoprimethe
+DNApolymerase.Incorporationofradioactivenucleotidescouldthen
+beusedtoinfertheorderofnucleotidesanywhere,notjustattheend
+terminiofbacteriophagegenomes[19,20,21].Howevertheactualde-
+terminationofbaseswasstillrestrictedtoshortstretchesofDNA,and
+stilltypicallyinvolvedaconsiderableamountofanalyticalchemistry
+andfractionationprocedures.
+Thenextpracticalchangetomakealargeimpactwasthereplace-
+mentof2-Dfractionation(whichoftenconsistedofbothelectrophore-
+sisandchromatography)withasingleseparationbypolynucleotide
+Fig.1.First-generationDNAsequencingtechnologies.ExampleDNAtobesequenced(a)is
+lengthviaelectrophoresisthroughpolyacrylamidegels,whichprovided
+illustratedundergoingeitherSanger(b)orMaxam–Gilbert(c)sequencing.(b):Sanger's
+muchgreaterresolvingpower.Thistechniquewasusedintwoinfluen-
+‘chain-termination’sequencing.Radio-orfluorescently-labelledddNTPnucleotidesofa
+tial yet complex protocols from the mid-1970s: Alan Coulson and giventype-whichonceincorporated,preventfurtherextension-areincludedinDNApo-
+Sanger's‘plusandminus’systemin1975andAllanMaxamandWalter lymerisationreactionsatlowconcentrations(primedoffa5′sequence,notshown).
+Gilbert'schemicalcleavagetechnique[22,23].Theplusandminustech-
+Thereforeineachofthefourreactions,sequencefragmentsaregeneratedwith3′trunca-
+tionsasaddNTPisrandomlyincorporatedataparticularinstanceofthatbase(underlined
+niqueusedDNApolymerasetosynthesizefromaprimer,incorporating
+3′terminalcharacters).(c):MaxamandGilbert's‘chemicalsequencing’method.DNA
+radiolabellednucleotides,beforeperformingtwosecondpolymerisa- mustfirstbelabelled,typicallybyinclusionofradioactiveP32inits5′phosphatemoiety
+tionreactions:a‘plus’reaction,inwhichonlyasingletypeofnucleotide (shownherebyⓅ).Differentchemicaltreatmentsarethenusedtoselectivelyremove
+ispresent,thusallextensionswillendwiththatbase,anda‘minus’ thebasefromasmallproportionofDNAsites.Hydrazineremovesbasesfrompyrimidines
+(cytosineandthymine),whilehydrazineinthepresenceofhighsaltconcentrationscan
+reaction,inwhichthreeareused,whichproducessequencesuptothe
+onlyremovethosefromcytosine.Acidcanthenbeusedtoremovethebasesfrompurines
+positionbeforethenextmissingnucleotide.Byrunningtheproducts
+(adenineandguanine),withdimethylsulfatebeingusedtoattackguanines(although
+onapolyacrylamidegelandcomparingbetweentheeightlanes,one adeninewillalsobeaffectedtoamuchlesserextent).Piperidineisthenusedtocleave
+isabletoinferthepositionofnucleotidesateachpositioninthecovered thephophodiesterbackboneattheabasicsite,yieldingfragmentsofvariablelength.
+sequence(exceptforthosewhichliewithinahomopolymer,i.e.arunof (d):Fragmentsgeneratedfromeithermethodologycanthenbevisualizedviaelectropho-
+resisonahigh-resolutionpolyacrylamidegel:sequencesaretheninferredbyreading‘up’
+thesamenucleotide).ItwasusingthistechniquethatSangerandcol-
+thegel,astheshorterDNAfragmentsmigratefastest.InSangersequencing(left)the
+leaguessequencedthefirstDNAgenome,thatofbacteriophageϕX174 sequenceisinferredbyfindingthelaneinwhichthebandispresentforagivensite,as
+(or‘PhiX’,whichenjoysapositioninmanysequencinglabstodayasa the3′terminatinglabelledddNTPcorrespondstothebaseatthatposition.Maxam–Gilbert
+positivecontrolgenome)[24].Whilestillusingpolyacrylamidegelsto sequencingrequiresasmalladditionallogicalstep:TsandAscanbedirectlyinferredfrom
+abandinthepyrimidineorpurinelanesrespectively,whileGandCareindicatedbythe
+resolveDNAfragments,theMaxamandGilberttechniquedifferedsig-
+presenceofdualbandsintheGandA+Glanes,orCandC+Tlanesrespectively.
+nificantlyinitsapproach.InsteadofrelyingonDNApolymerasetogen-
+eratefragments,radiolabelledDNAistreatedwithchemicalswhich
+breakthechainatspecificbases;afterrunningonapolyacrylamide strands.Dideoxynucleotides(ddNTPs)lackthe3′hydroxylgroupthat
+gelthelengthofcleavedfragments(andthuspositionofspecificnucle- isrequiredforextensionofDNAchains,andthereforecannotforma
+otides)canbedeterminedandthereforesequenceinferred(seeFig.1, bondwiththe5′phosphateofthenextdNTP[26].Mixingradiolabelled
+right).Thiswasthefirsttechniquetobewidelyadopted,andthus ddNTPsintoaDNAextensionreactionatafractionoftheconcentration
+mightbeconsideredtherealbirthof‘first-generation’DNAsequencing. ofstandarddNTPsresultsinDNAstrandsofeachpossiblelengthbeing
+Howeverthemajorbreakthroughthatforeveralteredtheprog- produced,asthedideoxynucleotidesgetrandomlyincorporatedasthe
+ressofDNAsequencingtechnologycamein1977,withthedevelop- strandextends,haltingfurtherprogression.Byperformingfourparallel
+mentofSanger's‘chain-termination’ordideoxytechnique[25].The reactionscontainingeachindividualddNTPbaseandrunningthere-
+chain-terminationtechniquemakesuseofchemicalanaloguesof sultsonfourlanesofapolyacrylamidegel,oneisabletouseautoradiog-
+thedeoxyribonucleotides(dNTPs)thatarethemonomersofDNA raphytoinferwhatthenucleotidesequenceintheoriginaltemplate
+
+J.M.Heather,B.Chain/Genomics107(2016)1–8 3
+was,astherewillaradioactivebandinthecorrespondinglaneatthat attachingtheDNAtoparamagneticbeads,andenzymaticallydegrading
+positionofthegel(seeFig.1,left).Whileworkingonthesameprinciple unincorporateddNTPstoremovetheneedforlengthywashingsteps.
+asothertechniques(thatofproducingallpossibleincrementallength Themajordifficultyposedbythistechniqueisfindingouthowmany
+sequencesandlabellingtheultimatenucleotide),theaccuracy,robust- ofthesamenucleotidethereareinarowatagivenposition:theinten-
+nessandeaseofuseledtothedideoxychain-terminationmethod–or sityoflightreleasedcorrespondstothelengthofthehomopolymer,but
+simply,Sangersequencing–tobecomethemostcommontechnology noiseproducedanon-linearreadoutabovefourorfiveidenticalnucle-
+usedtosequenceDNAforyearstocome. otides[51].Pyrosequencingwaslaterlicensedto454LifeSciences,a
+AnumberofimprovementsweremadetoSangersequencinginthe biotechnology company founded by Jonathan Rothburg, where it
+followingyears,whichprimarilyinvolvedthereplacementofphospho- evolvedintothefirstmajorsuccessfulcommercial‘next-generationse-
+ortritrium-radiolabellingwithfluorometricbaseddetection(allowing quencing’(NGS)technology.
+thereactiontooccurinonevesselinsteadoffour)andimproveddetec- Thesequencingmachines produced by 454(later purchased by
+tionthroughcapillarybasedelectrophoresis.Bothoftheseimprove- Roche) were a paradigm shift in that they allowed the mass
+mentscontributedtothedevelopmentofincreasinglyautomatedDNA parallelisationofsequencingreactions,greatlyincreasingtheamount
+sequencing machines [27,28,29,30,31,32,33], and subsequently the ofDNAthatcanbesequencedinanyonerun[52].LibrariesofDNAmol-
+firstcropofcommercialDNAsequencingmachines[34]whichwere eculesarefirstattachedtobeadsviaadaptersequences,whichthenun-
+usedtosequencethegenomesofincreasinglycomplexspecies. dergoawater-in-oilemulsionPCR(emPCR)[53]tocoateachbeadina
+Thesefirst-generationDNAsequencingmachinesproducereads clonalDNApopulation,whereideallyonaverageoneDNAmolecule
+slightlylessthanonekilobase(kb)inlength:inordertoanalyselonger endsupononebead,whichamplifiesinitsowndropletintheemulsion
+fragmentsresearchersmadeuseoftechniquessuchas‘shotgunse- (seeFig.2aandc).TheseDNA-coatedbeadsarethenwashedovera
+quencing’ where overlapping DNA fragments were cloned and se- picoliterreactionplatethatfitsonebeadperwell;pyrosequencing
+quenced separately, and then assembled into one long contiguous thenoccursassmallerbead-linkedenzymesanddNTPsarewashed
+sequence(or‘contig’)insilico[35,36].Thedevelopmentoftechniques overtheplate,andpyrophosphatereleaseismeasuredusingacharged
+such as polymerase chain reaction (PCR) [37,38] and recombinant coupledevice(CCD)sensorbeneaththewells.Thissetupwascapable
+DNAtechnologies[39,40]furtheraidedthegenomicsrevolutionbypro- ofproducingreadsaround400–500basepairs(bp)long,forthemillion
+vidingmeansofgeneratingthehighconcentrationsofpureDNAspecies orsowellsthatwouldbeexpectedtocontainsuitablyclonally-coated
+requiredforsequencing.Improvementsinsequencingalsooccurredby beads[52].Thisparallelisationincreasedtheyieldofsequencingefforts
+lessdirectroutes.Forinstance,theKlenowfragmentDNApolymerase– byordersofmagnitudes,forinstanceallowingresearcherstocomplete-
+afragmentoftheEscherichiacoliDNApolymerasethatlacks5′to3′ lysequenceasinglehuman'sgenome–thatbelongingtoDNAstructure
+exonucleaseactivity,producedthroughproteasedigestionofthenative pioneer,JamesWatson–farquickerandcheaperthanasimilareffortby
+enzyme[41]–hadoriginallybeenusedforsequencingduetoitsability DNA-sequencing entrepreneur Craig Venter's team using Sanger
+toincorporateddNTPsefficiently.However,moresequencedgenomes sequencing the preceding year [54,55]. The first high-throughput
+andtoolsforgeneticmanipulationprovidedtheresourcestofindpoly- sequencing (HTS) machine widely available to consumers was the
+merasesthatwerebetterataccommodatingtheadditionalchemical original454machine,calledtheGS20,whichwaslatersupercededby
+moeitiesoftheincreasinglymodifieddNTPsusedforsequencing[42]. the454GSFLX,whichofferedagreaternumberofreads(byhaving
+Eventually,newerdideoxysequencers–suchastheABIPRISMrange morewellsinthe‘picotiter’plate)aswellasbetterqualitydata[56].
+developedfromLeroyHood'sresearch,producedbyAppliedBiosystems This principle of performing huge numbers of parallel sequencing
+[43],whichallowedsimultaneoussequencingofhundredsofsamples reactionsonamicrometerscale–oftenmadepossibleasaresultof
+[44] – came to be used in the Human Genome Project, helping to improvementsinmicrofabricationandhigh-resolutionimaging–is
+producethefirstdraftofthatmammothundertakingyearsaheadof whatcametodefinethesecond-generationofDNAsequencing[57].
+schedule[45,46]. Anumberofparallelsequencingtechniquessprungupfollowingthe
+successof454.ThemostimportantamongthemisarguablytheSolexa
+3.Second-generationDNAsequencing method of sequencing, which was later acquired by Illumina [56].
+Insteadofparallelisingbyperformingbead-basedemPCR,adapter-
+Concurrentwiththedevelopmentoflarge-scaledideoxysequencing bracketedDNAmoleculesarepassedoveralawnofcomplementary
+efforts,anothertechniqueappearedthatsetthestageforthefirstwave oligonucleotidesboundtoaflowcell;asubsequentsolidphasePCR
+in the next generation of DNA sequencers. This method markedly produces neighbouring clusters of clonal populations from each of
+differed from existing methods in that it did not infer nucleotide the individual original flow-cell binding DNA strands [58,59]. This
+identitythroughusingradio-orfluorescently-labelleddNTPsoroligo- process has been dubbed ‘bridge amplification’, due to replicating
+nucleotidesbeforevisualisingwithelectrophoresis.Insteadresearchers DNAstrandshavingtoarchovertoprimethenextroundofpolymerisa-
+utilizedarecentlydiscoveredluminescentmethodformeasuringpyro- tionoffneighbouringsurface-boundoligonucleotides(seeFig.2bandd)
+phosphatesynthesis:thisconsistedofatwo-enzymeprocessinwhich [56].SequencingitselfisachievedinaSBSmannerusingfluorescent
+ATPsulfurylaseisusedtoconvertpyrophosphateintoATP,whichis ‘reversible-terminator’dNTPs,whichcannotimmediatelybindfurther
+thenusedasthesubstrateforluciferase,thusproducinglightpropor- nucleotidesasthefluorophoreoccupiesthe3′hydroxylposition;this
+tionaltotheamountofpyrophosphate[47].Thisapproachwasused mustbecleavedawaybeforepolymerisationcancontinue,whichal-
+toinfersequencebymeasuringpyrophosphateproductionaseachnu- lowsthesequencingtooccurinasynchronousmanner[60].These
+cleotideiswashedthroughthesysteminturnoverthetemplateDNA modifieddNTPsandDNApolymerasearewashedovertheprimed,
+affixedtoasolidphase[48].Notethatdespitethedifferences,both single-strandedflow-cellboundclustersincycles.Ateachcycle,the
+Sanger'sdideoxyandthispyrosequencingmethodare‘sequence-by- identityoftheincorporatingnucleotidecanbemonitoredwithaCCD
+synthesis’(SBS)techniques,astheybothrequirethedirectactionof byexcitingthefluorophoreswithappropriatelasers,beforeenzymatic
+DNApolymerasetoproducetheobservableoutput(incontrasttothe removaloftheblockingfluorescentmoietiesandcontinuationtothe
+Maxam–Gilberttechnique).Thispyrosequencingtechnique,pioneered nextposition.WhilethefirstGenomeAnalyzer(GA)machineswereini-
+by Pål Nyrén and colleagues, possessed a number of features that tiallyonlycapableofproducingveryshortreads(upto35bplong)they
+wereconsideredbeneficial:itcouldbeperformedusingnaturalnucleo- hadanadvantageinthattheycouldproducepaired-end(PE)data,in
+tides (instead of the heavily-modified dNTPs used in the chain- whichthesequenceatbothendsofeachDNAclusterisrecorded.This
+terminationprotocols),andobservedinrealtime(insteadofrequiring isachievedbyfirstobtainingoneSBSreadfromthesingle-stranded
+lengthy electrophoreses) [49,50,51]. Later improvements included flow-cellboundDNA,beforeperformingasingleroundofsolid-phase
+
+4 J.M.Heather,B.Chain/Genomics107(2016)1–8
+DNAextensionfromremainingflow-cellboundoligonucleotidesand previously with the open-source ‘polony’ sequencing developed in
+removing the already-sequenced strand. Having thus reversed the GeorgeChurch'sgroup[65].WhiletheSOLiDplatformisnotableto
+orientationoftheDNAstrandsrelativetotheflow-cell,asecondread producethereadlengthanddepthofIlluminamachines[66],mak-
+isthenobtainedfromtheoppositeendofthemoleculestothefirst.As ingassemblymorechallenging,ithasremainedcompetitiveona
+theinputmoleculesareofanapproximateknownlength,havingPE cost per base basis [67]. Another notable technology based on
+data provides a greater amount of information. This improves the sequence-by-ligation was Complete Genomic's ‘DNA nanoballs’
+accuracywhenmappingreadstoreferencesequences,especiallyacross technique, where sequences are obtained similarly from probe-
+repetitive sequences, and aids in detection of spliced exons and ligationbuttheclonalDNApopulationgenerationisnovel:instead
+rearrangedDNAorfusedgenes.ThestandardGenomeAnalyzerversion ofabeadorbridgeamplification,rollingcircleamplificationisused
+(GAIIx)waslaterfollowedbytheHiSeq,amachinecapableofeven togeneratelongDNAchainsconsistingofrepeatingunitsofthetem-
+greater read length and depth, and then the MiSeq, which was a platesequenceborderedbyadapters,whichthenselfassembleinto
+lower-throughput(butlowercost)machinewithfasterturnaround nanoballs,whichareaffixedtoaslidetobesequenced [68].The
+andlongerreadlengths[61,62]. last remarkable second-generation sequencing platform is that
+Anumberofothersequencingcompanies,eachhostingtheirown developed by Jonathan Rothburg after leaving 454. Ion Torrent
+novelmethodologies,havealsoappeared(anddisappeared)andhad (anotherLifeTechnologiesproduct)isthefirstso-called‘post-light
+variableimpactsuponbothwhatexperimentsarefeasibleandthemar- sequencing’technology,asitusesneitherfluorescencenorlumines-
+ketatlarge.Intheearlyyearsofsecond-generationsequencingperhaps cence[69].Inamanneranalogousto454sequencing,beadsbearing
+thethirdmajoroption(alongside454andSolexa/Illuminasequencing) clonalpopulationsofDNAfragments(producedviaanemPCR)are
+[63] was the sequencing by oligonucleotide ligation and detection washedoverapicowellplate,followedbyeachnucleotideinturn;
+(SOLiD)systemfromAppliedBiosystems(whichbecameLifeTechnol- howevernucleotideincorporationismeasurednotbypyrophos-
+ogiesfollowingamergerwithInvitrogen)[64].Asitsnamesuggests, phaterelease,butthedifferenceinpHcausedbythereleaseofpro-
+SOLiDsequencednotbysynthesis(i.e.catalysedwithapolymerase), tons (H + ions) during polymerisation, made possible using the
+butbyligation,usingaDNAligase,buildingonprinciplesestablished complementary metal-oxide-semiconductor (CMOS) technology
+Fig.2.Second-generationDNAsequencingparallelizedamplification.(a):DNAmoleculesbeingclonallyamplifiedinanemulsionPCR(emPCR).AdapterligationandPCRproducesDNA
+librarieswithappropriate5′and3′ends,whichcanthenbemadesinglestrandedandimmobilizedontoindividualsuitablyoligonucleotide-taggedmicrobeads.Bead-DNAconjugatescan
+thenbeemulsifiedusingaqueousamplificationreagentsinoil,ideallyproducingemulsiondropletscontainingonlyonebead(illustratedinthetwoleftmostdroplets,withdifferentmol-
+eculesindicatedindifferentcolours).ClonalamplificationthenoccursduringtheemPCRaseachtemplateDNAisphysicallyseparatefromallothers,withdaughtermoleculesremaining
+boundtothemicrobeads.Thisistheconceptualbasisunderlyingsequencingin454,IonTorrentandpolonysequencingprotocols.(b):Bridgeamplificationtoproduceclustersofclonal
+DNApopulationsinaplanarsolid-phasePCRreaction,asoccursinSolexa/Illuminasequencing.Single-strandedDNAwithterminatingsequencescomplementarytothetwolawn-oligos
+willannealwhenwashedovertheflow-cell,andduringisothermalPCRwillreplicateinaconfinedarea,bendingovertoprimeatneighbouringsites,producingalocalclusterofidentical
+molecules.(c)and(d)demonstratehowthesetwodifferentformsofclonally-amplifiedsequencescanthenbereadinahighlyparallelizedmanner:emPCR-producedmicrobeadscanbe
+washedoverapicotiterplate,containingwellslargeenoughtofitonlyonebead(c).DNApolymerasecanthenbeaddedtothewells,andeachnucleotidecanbewashedoverinturn,and
+dNTPincorporationmonitored(e.g.viapyrophosphateorhydrogenionrelease).Flow-cellboundclustersproducedviabridgeamplification(d)canbevisualizedbydetectingfluorescent
+reversible-terminatornucleotidesattheendsofaproceedingextensionreaction,requiringcycle-by-cyclemeasurementsandremovalofterminators.
+
+J.M.Heather,B.Chain/Genomics107(2016)1–8 5
+usedinthemanufactureofmicroprocessorchips[69].Thistechnol- shortreads),thiswasthefirsttechnologytoallowsequencingof
+ogyallowsforveryrapidsequencingduringtheactualdetection non-amplifiedDNA,thusavoidingallassociatedbiasesanderrors
+phase[67],althoughaswith454(andallotherpyrosequencingtech- [73,75].AsHelicosfiledforbankruptcyearlyin2012[80]othercom-
+nologies)itislessabletoreadilyinterprethomopolymersequences paniestookupthethird-generationbaton.
+duetothelossofsignalasmultiplematchingdNTPsincorporate[70]. Atthetimeofwriting,themostwidelyusedthird-generation
+Theoft-described‘genomicsrevolution’,driveninlargepartby technologyisprobablythesinglemoleculerealtime(SMRT)plat-
+these remarkable changes in nucleotide sequencing technology, formfromPacificBiosciences[81],availableonthePacBiorangeof
+hasdrasticallyalteredthecostandeaseassociatedwithDNAse- machines.DuringSMRTrunsDNApolymerisationoccursinarrays
+quencing.ThecapabilitiesofDNAsequencershavegrownatarate of microfabricated nanostructures called zero-mode waveguides
+evenfasterthanthatseeninthecomputingrevolutiondescribed (ZMWs),whichareessentiallytinyholesinametallicfilmcovering
+byMoore'slaw:thecomplexityofmicrochips(measuredbynumber achip.TheseZMWsexploitthepropertiesoflightpassingthrough
+oftransistorsperunitcost)doublesapproximatelyeverytwoyears, aperturesofadiametersmallerthanitswavelength,whichcauses
+whilesequencingcapabilitiesbetween2004and2010doubledevery ittodecayexponentially,exclusivelyilluminatingtheverybottom
+fivemonths[71].Thevariousoffshoottechnologiesarediversein ofthewells.Thisallowsvisualisationofsinglefluorophoremolecules
+their chemistries, capabilities and specifications, providing re- closetothebottomoftheZMW,duetothezoneoflaserexcitation
+searcherswithadiversetoolboxwithwhichtodesignexperiments. beingsosmall,evenoverthebackgroundofneighbouringmolecules
+HoweverinrecentyearstheIlluminasequencingplatformhasbeen insolution[82].DepositionofsingleDNApolymerasemoleculesin-
+themostsuccessful,tothepointofnearmonopoly[72]andthuscan sidetheZMWsplacestheminsidetheilluminatedregion(Fig.3a):
+probablyconsideredtohavemadethegreatestcontributiontothe bywashingovertheDNAlibraryofinterestandfluorescentdNTPs,
+second-generationofDNAsequencers. theextensionofDNAchainsbysinglenucleotidescanbemonitored
+inrealtime,asfluorescentnucleotidebeingincorporated–andonly
+4.Third-generationDNAsequencing thosenucleotides–willprovidedetectablefluorescence,afterwhich
+thedyeiscleavedaway,endingthesignalforthatposition[83].This
+Thereisconsiderablediscussionaboutwhatdefinesthedifferent processcansequencesinglemoleculesinaveryshortamountof
+generationsofDNAsequencingtechnology,particularlyregardingthe time.ThePacBiorangepossessesanumberofotheradvantageous
+divisionfromsecondtothird[73,74,75,76].Argumentsaremadethat featuresthatarenotwidelysharedamongothercommerciallyavail-
+singlemoleculesequencing(SMS),real-timesequencing,andsimple ablemachines.Assequencingoccursattherateofthepolymeraseit
+divergencefromprevioustechnologiesshouldbethedefiningcharac- produceskineticdata,allowingfordetectionofmodifiedbases[84].
+teristics of the third-generation. It is also feasible that a particular PacBiomachinesarealsocapableofproducingincrediblylongreads,
+technologymightstraddletheboundary.Hereweconsiderthirdgener- uptoandexceeding10kbinlength,whichareusefulfordenovoge-
+ationtechnologiestobethosecapableofsequencingsinglemolecules, nomeassemblies[73,81].
+negatingtherequirementforDNAamplificationsharedbyallprevious Perhapsthemostanticipatedareaforthird-generationDNAse-
+technologies. quencingdevelopmentisthepromiseofnanoporesequencing,itself
+ThefirstSMStechnologywasdevelopedinthelabofStephen anoffshootofalargerfieldofusingnanoporesforthedetectionand
+Quake [77,78], later commercialized by Helicos BioSciences, and quantificationofallmannerofbiologicalandchemicalmolecules[85].
+workedbroadlyinthesamemannerthatIlluminadoes,butwithout Thepotentialfornanoporesequencingwasfirstestablishedevenbefore
+anybridgeamplification;DNAtemplatesbecomeattachedtoapla- second-generationsequencinghademerged,whenresearchersdem-
+narsurface,andthenproprietyfluorescentreversibleterminator onstratedthatsingle-strandedRNAorDNAcouldbedrivenacross
+dNTPs(so-called‘virtualterminators’[79])arewashedoverone alipidbilayerthroughlargeα-hemolysinionchannelsbyelectro-
+baseatimeandimaged,beforecleavageandcyclingthenextbase phoresis.Moreover,passagethroughthechannelblocksionflow,
+over.Whilerelativelyslowandexpensive(andproducingrelatively decreasingthecurrentforalengthoftimeproportionaltothelength
+Fig.3.Third-generationDNAsequencingnucleotidedetection.(a):Nucleotidedetectioninazero-modewaveguide(ZMW),asfeaturedinPacBiosequencers.DNApolymerasemolecules
+areattachedtothebottomofeachZMW(*),andtargetDNAandfluorescentnucleotidesareadded.Asthediameterisnarrowerthantheexcitationlight'swavelength,illuminationrapidly
+decaystravellinguptheZMW:nucleotidesbeingincorporatedduringpolymerisationatthebaseoftheZMWprovidereal-timeburstsoffluorescentsignal,withoutundueinterference
+fromotherlabelleddNTPsinsolution.(b):NanoporeDNAsequencingasemployedinONT'sMinIONsequencer.DoublestrandedDNAgetsdenaturedbyaprocessiveenzyme(†)which
+ratchetsoneofthestrandsthroughabiologicalnanopore(‡)embeddedinasyntheticmembrane,acrosswhichavoltageisapplied.AsthessDNApassesthroughthenanoporethe
+differentbasespreventionicflowinadistinctivemanner,allowingthesequenceofthemoleculetobeinferredbymonitoringthecurrentateachchannel.
+
+6 J.M.Heather,B.Chain/Genomics107(2016)1–8
+of the nucleic acid [86]. There is also the potential to use non- [6] R.W.Holley,J.T.Madison,A.Zamir,Anewmethodforsequencedeterminationof
+largeoligonucleotides,Biochem.Biophys.Res.Commun.17(1964)389–394.
+biological,solid-statetechnologytogeneratesuitablenanopores, [7] J.T.Madison,R.W.Holley,Thepresenceof5,6-dihydrouridylicacidinyeast“soluble”
+whichmightalsoprovidetheabilitytosequencedoublestranded ribonucleicacid,Biochem.Biophys.Res.Commun.18(1965)153–157.
+DNAmolecules[87,88].OxfordNanoporeTechnologies(ONT),the [8] R.W.Holley,etal.,Structureofaribonucleicacid,Science147(1965)1462–1465
+firstcompanyofferingnanoporesequencers,hasgeneratedagreat (URLhttp://www.sciencemag.org.libproxy.ucl.ac.uk/content/147/3664/1462.full.pdf).
+[9] F.Sanger,G.Brownlee,B.Barrell,Atwo-dimensionalfractionationprocedurefor
+dealofexcitementovertheirnanoporeplatformsGridIONandMinION radioactivenucleotides,J.Mol.Biol.13(1965)373-IN4(URLhttp://linkinghub.
+(Fig.3b)[89,90],thelatterofwhichisasmall,mobilephonesizedUSB elsevier.com/retrieve/pii/S0022283665801048).
+device,whichwasfirstreleasedtoendusersinanearlyaccesstrial [10] G.Brownlee,F.Sanger,Nucleotidesequencesfromthelowmolecularweightribo-
+somalRNAofEscherichiacoli,J.Mol.Biol.23(1967)337–353.
+in2014[91].Despitetheadmittedlypoorqualityprofilescurrently
+[11] S.Cory,K.A.Marcker,S.K.Dube,B.F.Clark,Primarystructureofamethioninetrans-
+observed,itishopedthatsuchsequencersrepresentagenuinelydis- ferRNAfromEscherichiacoli,Nature220(1968)1039–1040.
+ruptivetechnologyintheDNAsequencingfield,producingincredibly [12] S.K.Dube,K.A.Marcker,B.F.Clark,S.Cory,NucleotidesequenceofN-formyl-
+methionyl-transferRNA,Nature218(1968)232–233.
+longread(non-amplified)sequencedatafarcheaperandfasterthan
+[13] H.M.Goodman,J.Abelson,A.Landy,S.Brenner,J.D.Smith,Ambersuppression:a
+waspreviouslypossible[92,90,85].AlreadyMinIONshavebeenused nucleotidechangeintheanticodonofatyrosinetransferRNA,Nature217(1968)
+ontheirowntogeneratebacterialgenomereferencesequences[93,
+1019–1024.
+[14] J.Adams,P.Jeppesen,F.Sanger,B.Barrell,Nucleotidesequencefromthecoat
+94]andtargetedamplicons[95,96],orusedtogenerateascaffoldto proteincistronofR17bacteriophageRNA,Nature228(1969)1009–1014(URL
+mapIlluminareadsto[97,98,96],combiningtheultralongreadlength http://adsabs.harvard.edu/abs/1969Natur.223.1009A).
+of thenanopore technology andthehigh read depth andaccuracy [15] W.Min-Jou,G.Haegeman,M.Ysebaert,W.Fiers,Nucleotidesequenceofthegene
+codingforthebacteriophageMS2coatprotein,Nature237(1972)82–88(URL
+affordedbytheshortreadsequencing.Thefastruntimesandcompact http://adsabs.harvard.edu/abs/1972Natur.237…82J).
+natureoftheMinIONmachinealsopresentstheopportunitytodecen- [16] W.Fiers,etal.,CompletenucleotidesequenceofbacteriophageMS2RNA:primary
+tralizesequencing,inamoveawayfromthecoreservicesthatare andsecondarystructureofthereplicasegene,Nature260(1976)500–507(URL
+commontoday.Theycanevenbedeployeditinthefield,asproved http://www.nature.com/nature/journal/v260/n5551/abs/260500a0.html).
+[17] R.Wu,A.Kaiser,Structureandbasesequenceinthecohesiveendsofbacteriophage
+byJoshuaQuickandNicholasLomanearlierthisyearwhentheyse- lambdaDNA,J.Mol.Biol.35(1968)523–537.
+quencedEbolavirusesinGuineatwodaysaftersamplecollection[99]. [18] R.Wu,NucleotidesequenceanalysisofDNA,Nature51(1972)501–521(URLhttp://
+Nanoporesequencerscouldthereforerevolutionizenotjustthecompo- www.nature.com/nature-newbio/journal/v236/n68/abs/newbio236198a0.html).
+[19] R.Padmanabhan,R.Wu,NucleotidesequenceanalysisofDNA,Biochem.Biophys.
+sitionofthedatathatcanbeproduced,butwhereandwhenitcanbe Res.Commun.48(1972)1295–1302.
+produced,andbywhom. [20] F.Sanger,J.E.Donelson,A.R.Coulson,H.Kossel,D.Fischer,UseofDNApolymeraseI
+primedbyasyntheticoligonucleotidetodetermineanucleotidesequenceinphage
+f1DNA,Proc.Natl.Acad.Sci.U.S.A.70(1973)1209–1213(URLhttp://www.pnas.
+org/content/70/4/1209.short).
+5.Conclusions
+[21] R.Padmanabhan,E.Jay,R.Wu,Chemicalsynthesisofaprimeranditsuseinthe
+sequenceanalysisofthelysozymegeneofbacteriophageT4,Proc.Natl.Acad.
+ItishardtooverstatetheimportanceofDNAsequencingtobio- Sci.U.S.A.71(1974)2510–2514(URLhttp://www.pnas.org/content/71/6/
+2510.short).
+logicalresearch;atthemostfundamentallevelitishowwemeasure
+[22] F.Sanger,A.Coulson,ArapidmethodfordeterminingsequencesinDNAbyprimed
+oneofthemajorpropertiesbywhichterrestriallifeformscanbede- synthesiswithDNApolymerase,J.Mol.Biol.94(1975)441–448(URLhttp://www.
+finedanddifferentiatedfromeachother.Thereforeoverthelasthalf sciencedirect.com/science/article/pii/0022283675902132).
+[23] A.M.Maxam,W.Gilbert,AnewmethodforsequencingDNA,Proc.Natl.Acad.Sci.
+centurymanyresearchersfromaroundtheglobehaveinvesteda U.S.A.74(1977)560–564(URLhttp://www.pnas.org/content/74/2/560.short).
+greatdealoftimeandresourcestodevelopingandimprovingthe [24] F.Sanger,etal.,NucleotidesequenceofbacteriophagephiX174DNA,Nature265
+technologiesthatunderpinDNAsequencing.Atthegenesisofthis (1977)687–695(URLhttp://scholar.google.com/scholar?hl=en&btnG=Search&q=
+field,workingprimarilyfromaccessibleRNAtargets,researchers intitle:Nucleotide+sequence+of+bacteriophage+PhiX174#3).
+[25] S.FredSanger,A.R.C.Nicklen,DNAsequencingwithchain-terminating,Proc.Natl.
+would spend years laboriously producing sequences that might Acad.Sci.74(1977)5463–5467.
+numberfromadozentoahundrednucleotidesinlength.Overthe [26] Z.Chidgeavadze,R.S.Beabealashvilli,2′,3′-Dideoxy-3'aminonucleoside5′-
+years,innovationsinsequencingprotocols,molecularbiologyand triphosphatesaretheterminatorsofDNAsynthesiscatalyzedbyDNApolymerases,
+NucleicAcidsRes.12(1984)1671–1686(URLhttp://www.ncbi.nlm.nih.gov/pmc/
+automationincreasedthetechnologicalcapabilitiesofsequencing articles/PMC318607/).
+whiledecreasingthecost,allowingthereadingofDNAhundredsof [27] L.M.Smith,S.Fung,M.W.Hunkapiller,T.J.Hunkapiller,L.E.Hood,Thesynthesisof
+basepairsinlength,massivelyparallelizedtoproducegigabasesof
+oligonucleotidescontaininganaliphaticaminogroupatthe5′terminussynthesis
+offluorescentDNAprimersforuseinDNAsequenceanalysis,NucleicAcidsRes.
+datainonerun.Researchersmovedfromthelabtothecomputer, 13(1985)2399–2412.
+frompouringovergelstorunningcode.Genomesweredecoded, [28] W.Ansorge,B.S.Sproat,J.Stegemann,C.Schwager,Anon-radioactiveauto-
+paperspublished,companiesstarted–andoftenlaterdissolved– matedmethodforDNAsequencedetermination,J.Biochem.Biophys.Methods
+13(1986)315–323(URLhttp://www.sciencedirect.com/science/article/pii/
+withrepositoriesofDNAsequencedatagrowingallthewhile.There-
+0165022X86900382).
+fore DNA sequencing – in many respects a relatively recent and [29] W.Ansorge,B.Sproat,J.Stegemann,C.Schwager,M.Zenke,AutomatedDNAse-
+forward-focussedresearchdiscipline–hasarichhistory.Anunder- quencing:ultrasensitivedetectionoffluorescentbandsduringelectrophoresis,
+NucleicAcidsRes.15(1987)4593–4602(URLhttp://nar.oxfordjournals.org/
+standingofthishistorycanprovideappreciationofcurrentmethod-
+content/15/11/4593.short).
+ologiesandprovidenewinsightsforfutureones,aslessonslearntin [30] J.M.Prober,etal.,DNAsequencingwithrapidforsystemfluorescentchain-
+thepreviousgenerationinformtheprogressofthenext. terminatingdideoxynuclcotides,Science238(1987)336–341.
+[31] H.Kambara,T.Nishikawa,Y.Katayama,T.Yamaguchi,Optimizationofparameters
+inaDNAsequenatorusingfluorescencedetection,Nat.Biotechnol.6(1988)
+816–820(URLhttp://www.nature.com/nbt/journal/v6/n7/abs/nbt0788-816.html).
+References [32] H.Swerdlow,R.Gesteland,Capillarygelelectrophoresisforrapid,highresolution
+DNA sequencing, Nucleic Acids Res. 18 (1990) 1415–1419 (URL http://nar.
+[1] F.Sanger,FrederickSanger—Biographical,1980(URLhttp://www.nobelprize.org/ oxfordjournals.org/content/18/6/1415.short).
+nobel_prizes/chemistry/laureates/1980/sanger-bio.html). [33] J.Luckey,H.Drossman,HighspeedDNAsequencingbycapillaryelectrophoresis,
+[2] J.Watson,F.Crick,Molecularstructureofnucleicacids,Nature171(1953)709–756 NucleicAcidsRes.18(1990)4417–4421(URLhttp://nar.oxfordjournals.org/con-
+(URLhttp://www.nature.com/physics/looking-back/crick/). tent/18/15/4417.short).
+[3] D.T.Zallen,DespiteFranklin'swork,WilkinsearnedhisNobel,Nature425(2003) [34] T.Hunkapiller,R.Kaiser,B.Koop,L.Hood,Large-scaleandautomatedDNAsequence
+15. determination,Science254(1991)59–67(URLhttp://www.sciencemag.org/
+[4] C.Hutchison,A.DNAsequencing:benchtobedsideandbeyond,NucleicAcidsRes. content/254/5028/59.short).
+35(2007)6227–6237. [35] R.Staden,AstrategyofDNAsequencingemployingcomputerprograms,Nucleic
+[5] R.W.Holley,J.Apgar,S.H.Merrill,P.L.Zubkoff,Nucleotideandoligonucleotidecom- AcidsRes.6(1979)2601–2610.
+positionsofthealanine-,valine-,andtyrosine-acceptorsolubleribonucleicacidsof [36] S.Anderson,ShotgunDNAsequencingusingclonedDNaseI-generatedfragments,
+yeast,J.Am.Chem.Soc.83(1961)4861–4862(URLhttp://pubs.acs.org/doi/abs/10. NucleicAcidsRes.9(1981)3015–3027(URLhttp://nar.oxfordjournals.org/
+1021/ja01484a040). content/9/13/3015.short).
+
+J.M.Heather,B.Chain/Genomics107(2016)1–8 7
+[37] R.K.Saiki,S.Scharf,F.Faloona,K.B.Mullis,G.T.Horn,Enzymaticamplificationof [65] J.Shendure,etal.,Accuratemultiplexpolonysequencingofanevolvedbacterialge-
+β-globingenomicsequencesandrestrictionsiteanalysisfordiagnosisofsickle nome,Science309(2005)1728–1732(URLhttp://www.ncbi.nlm.nih.gov/pubmed/
+cellanemia,Science230(1985)1350–1354. 16081699).
+[38] R.K.Saiki,etal.,Primer-directedenzymaticamplificationofDNAwithathermosta- [66] H.P.J.Buermans,J.T.denDunnen,Nextgenerationsequencingtechnology:advances
+bleDNApolymerase,Science239(1988)487–491. andapplications,Biochim.Biophys.Acta1842(2014)1932–1941(URLhttp://www.
+[39] D.A.Jackson,R.H.Symonst,P.Berg,Biochemicalmethodforinsertingnewgenetic ncbi.nlm.nih.gov/pubmed/24995601).
+informationintoDNAofsimianvirus40:circularSV40DNAmoleculescontaining [67] T.C.Glenn,Fieldguidetonext-generationDNAsequencers,Mol.Ecol.Resour.11
+lambdaphagegenesandthegalactoseoperonofEscherichiacoli,Proc.Natl.Acad. (2011)759–769(URLhttp://www.ncbi.nlm.nih.gov/pubmed/21592312).
+Sci.U.S.A.69(1972)2904–2909. [68] R.Drmanac,etal.,Humangenomesequencingusingunchainedbasereadsonself-
+[40] S.N.Cohen,A.C.Y.Chang,H.W.Boyert,R.B.Hellingt,Constructionofbiologically assemblingDNAnanoarrays,Science(NewYork,N.Y.)327(2010)78–81(URL
+functionalbacterialplasmidsinvitro,Proc.Natl.Acad.Sci.U.S.A.70(1973) http://www.ncbi.nlm.nih.gov/pubmed/19892942).
+3240–3244. [69] J.M.Rothberg,etal.,Anintegratedsemiconductordeviceenablingnon-opticalge-
+[41] H.Klenow,I.Henningsen,Selectiveeliminationoftheexonucleaseactivityofthede- nomesequencing,Nature475(2011)348–352(URLhttp://www.ncbi.nlm.nih.
+oxyribonucleicacidpolymerasefromEscherichiacoliBbylimitedproteolysis,Proc. gov/pubmed/21776081).
+Natl.Acad.Sci.U.S.A.65(1970)168–175. [70] N.J.Loman,etal.,Performancecomparisonofbenchtophigh-throughputsequenc-
+[42] C.-Y.Chen,DNApolymerasesdriveDNAsequencing-by-synthesistechnologies:both ingplatforms,Nat.Biotechnol.30(2012)434–439(URLhttp://www.ncbi.nlm.nih.
+pastandpresent,Front.Microbiol.5(2014)305(URLhttp://www.pubmedcentral. gov/pubmed/22522955).
+nih.gov/articlerender.fcgi?artid=4068291&tool=pmcentrez&rendertype=abstract). [71] L.Stein,Thecaseforcloudcomputingingenomeinformatics,GenomeBiol.11
+[43] L.M.Smith,etal.,FluorescencedetectioninautomatedDNAsequenceanalysis, (2010)207(URLhttp://www.biomedcentral.com/content/pdf/gb-2010-11-5-
+Nature321(1986)674–679(URLhttp://www.nature.com/nature/journal/v321/ 207.pdf).
+n6071/abs/321674a0.html). [72] W.J.Greenleaf,A.Sidow,Thefutureofsequencing:convergenceofintelligentde-
+[44] W.J.Ansorge,Next-generationDNAsequencingtechniques,NewBiotechnol.25 signandmarketDarwinism,GenomeBiol.15(2014)303.
+(2009)195–203(URLhttp://www.ncbi.nlm.nih.gov/pubmed/19429539). [73] E.E.Schadt,S.Turner,A.Kasarskis,Awindowintothird-generationsequencing,
+[45] E.S.Lander,etal.,Initialsequencingandanalysisofthehumangenome,Nature409 Hum. Mol. Genet. 19 (2010) R227–R240 (URL http://www.ncbi.nlm.nih.gov/
+(2001)860–921(URLhttp://www.nature.com/nature/journal/v409/n6822/abs/ pubmed/20858600).
+409860a0.html). [74] T.P.Niedringhaus,D.Milanova,M.B.Kerby,M.P.Snyder,A.E.Barron,Landscapeof
+[46] J.C. Venter, et al., The sequence of the human genome, Science 291 (2001) next-generationsequencingtechnologies,Anal.Chem.83(2011)4327–4341(URL
+1304–1351(URLhttp://www.ncbi.nlm.nih.gov/pubmed/11181995). http://pubs.acs.org/doi/pdf/10.1021/ac2010857).
+[47] P.l.Nyrén,A.Lundin,Enzymaticmethodforcontinuousmonitoringofinorganicpy- [75] C.S.Pareek,R.Smoczynski,A.Tretyn,Sequencingtechnologiesandgenomese-
+rophosphatesynthesis,Anal.Biochem.509(1985)504–509(URLhttp://www. quencing,J.Appl.Genet.52(2011)413–435(URLhttp://www.pubmedcentral.
+sciencedirect.com/science/article/pii/0003269785902118). nih.gov/articlerender.fcgi?artid=3189340&tool=pmcentrez&rendertype=
+[48] E.D.Hyman,AnewmethodforsequencingDNA,Anal.Biochem.174(1988) abstract).
+423–436(URLhttp://www.pnas.org/content/74/2/560.short). [76] I.G.Gut,Newsequencingtechnologies,Clin.Transl.Oncol.15(2013)879–881(URL
+[49] P.l.Nyrén,EnzymaticmethodforcontinuousmonitoringofDNApolymerase http://www.ncbi.nlm.nih.gov/pubmed/23846243).
+activity,Anal.Biochem.238(1987)235–238(URLhttp://www.sciencedirect.com/ [77] I.Braslavsky,B.Hebert,E.Kartalov,S.R.Quake,Sequenceinformationcanbeobtain-
+science/article/pii/0003269787901588). edfromsingleDNAmolecules,Proc.Natl.Acad.Sci.U.S.A.100(2003)3960–3964
+[50] M.Ronaghi,S.Karamohamed,B.Pettersson,M.Uhlen,P.l.Nyrén,Real-timeDNA (URLhttp://www.pnas.org/content/100/7/3960.short).
+sequencingusingdetectionofpyrophosphaterelease,Anal.Biochem.242(1996) [78] T.D.Harris,etal.,Single-moleculeDNAsequencingofaviralgenome,Science
+84–89. (New York, N.Y.) 320 (2008) 106–109 (URL http://www.ncbi.nlm.nih.gov/
+[51] M.Ronaghi,M.Uhlen,P.1.Nyrén,Asequencingmethodbasedonreal-timepyro- pubmed/18388294).
+phosphate,Science281(1998)363–365(URLhttp://www.sciencemag.org/cgi/ [79] J.Bowers,etal.,Virtualterminatornucleotidesfornext-generationDNAsequencing,
+doi/10.1126/science.281.5375.363). Nat. Methods 6 (2009) 593–595 (URL http://www.pubmedcentral.nih.gov/
+[52] M. Margulies, M. Egholm, W. Altman, S. Attiya, Genome sequencing in articlerender.fcgi?artid=2719685&tool=pmcentrez&rendertype=abstract).
+microfabricatedhigh-densitypicolitrereactors,Nature437(2005)376–380(URL [80] GenomeWeb,HelicosBioSciencesFilesforChapter11BankruptcyProtection,2012
+http://www.nature.com/nature/journal/v437/n7057/abs/nature03959.html). (URLhttp://www.genomeweb.com/sequencing/helicos-biosciences-files-chapter-
+[53] D.S. Tawfik, A.D. Griffiths, Man-made cell-like compartments for molecular 11-bankruptcy-protection).
+evolution,Nat.Biotechnol.16(1998)652–656(URLhttp://www.weizmann.ac.il/ [81] E.L.vanDijk,H.Auger,Y.Jaszczyszyn,C.Thermes,Tenyearsofnext-generationse-
+Biological_Chemistry/scientist/Tawfik/papers/(14)TawfikGriffithsB0D79.pdf). quencingtechnology,TrendsGenet.30(2014)(URLhttp://linkinghub.elsevier.com/
+[54] S.Levy,etal.,Thediploidgenomesequenceofanindividualhuman,PLoSBiol.5 retrieve/pii/S0168952514001127).
+(2007),e254(URLhttp://www.pubmedcentral.nih.gov/articlerender.fcgi?artid= [82] M.J.Levene,etal.,Zero-modewaveguidesforsingle-moleculeanalysisathighcon-
+1964779&tool=pmcentrez&rendertype=abstract). centrations,Science299(2003)682–686(URLhttp://www.ncbi.nlm.nih.gov/
+[55] D.A.Wheeler,etal.,Thecompletegenomeofanindividualbymassivelyparallel pubmed/12560545).
+DNAsequencing,Nature452(2008)872–876(URLhttp://www.ncbi.nlm.nih.gov/ [83] J.Eid,etal.,Real-timeDNAsequencingfromsinglepolymerasemolecules,Science
+pubmed/18421352). 323(2009)133–138(URLhttp://www.sciencemag.org/content/323/5910/133.
+[56] K.V.Voelkerding,S.a.Dames,J.D.Durtschi,Next-generationsequencing:frombasic short).
+researchtodiagnostics,Clin.Chem.55(2009)641–658(URLhttp://www.ncbi.nlm. [84] B.A.Flusberg,etal.,DirectdetectionofDNAmethylationduringsingle-molecule,
+nih.gov/pubmed/19246620). real-time sequencing, Nat. Methods 7 (2010) 461–465 (URL http://www.
+[57] J.Shendure,H.Ji,Next-generationDNAsequencing,Nat.Biotechnol.26(2008) pubmedcentral.nih.gov/articlerender.fcgi?artid=2879396&tool=pmcentrez&
+1135–1145(URLhttp://www.ncbi.nlm.nih.gov/pubmed/18846087). rendertype=abstract).
+[58] M.Fedurco,A.Romieu,S.Williams,I.Lawrence,G.Turcatti,BTA,anovelreagentfor [85] F.Haque,J.Li,H.-C.Wu,X.-J.Liang,P.Guo,Solid-stateandbiologicalnano-
+DNAattachmentonglassandefficientgenerationofsolid-phaseamplifiedDNAcol- poreforreal-timesensingofsinglechemicalandsequencingofDNA,Nano
+onies,NucleicAcidsRes.34(2006),e22(URLhttp://www.pubmedcentral.nih.gov/ Today8(2013)56–74(URLhttp://www.sciencedirect.com/science/article/
+articlerender.fcgi?artid=1363783&tool=pmcentrez&rendertype=abstract). pii/S1748013212001454).
+[59] D.R.Bentley,etal.,Accuratewholehumangenomesequencingusingreversibleter- [86] J.J.Kasianowicz,E.Brandin,D.Branton,D.W.Deamer,Characterizationofindi-
+minatorchemistry,Nature456(2008)53–59(URLhttp://www.pubmedcentral.nih. vidualpolynucleotidemoleculesusingamembranechannel,Proc.Natl.Acad.
+gov/articlerender.fcgi?artid=2581791&tool=pmcentrez&rendertype=abstract Sci.U.S.A.93(1996)13770–13773(URLhttp://www.pnas.org/content/93/
+http://www.nature.com/nature/journal/v456/n7218/full/nature07517.html). 24/13770.short).
+[60] G.Turcatti,A.Romieu,M.Fedurco,A.-P.Tairi,Anewclassofcleavablefluorescentnu- [87] J.Li,D.Stein,C.Mcmullan,D.Branton,Ion-beamsculptingatnanometrelength
+cleotides:synthesisandoptimizationasreversibleterminatorsforDNAsequencingby scales,Nature412(2001)2–5.
+synthesis,NucleicAcidsRes.36(2008)e25(URLhttp://www.pubmedcentral.nih.gov/ [88] C.Dekker,Solid-statenanopores,Nat.Nanotechnol.2(2007)209–215(URLhttp://
+articlerender.fcgi?artid=2275100&tool=pmcentrez&rendertype=abstract). www.nature.com/nnano/journal/v2/n4/abs/nnano.2007.27.html).
+[61] S.Balasubramanian,Sequencingnucleicacids:fromchemistrytomedicine,Chem. [89] J.Clarke,H.Wu,L.Jayasinghe,A.Patel,Continuousbaseidentificationforsingle-
+Commun.47(2011)7281–7286(URLhttp://pubs.rsc.org/EN/content/articlehtml/ moleculenanoporeDNAsequencing,Nat.Nanotechnol.4(2009)265–270(URL
+2011/cc/c1cc11078k). http://www.nature.com/nnano/journal/v4/n4/abs/nnano.2009.12.html).
+[62] M.A.Quail,etal.,Ataleofthreenextgenerationsequencingplatforms:comparison [90] M.Eisenstein,Oxfordnanoporeannouncementsetssequencingsectorabuzz,Nat.
+ofIonTorrent,PacificBiosciencesandIlluminaMiSeqsequencers,BMCGenomics13 Biotechnol. 30 (2012) 295–296 URL http://www.ncbi.nlm.nih.gov/pubmed/
+(2012)341(URLhttp://www.pubmedcentral.nih.gov/articlerender.fcgi?artid= 22491260).
+3431227&tool=pmcentrez&rendertype=abstract). [91] N.J.Loman,A.R.Quinlan,Poretools:atoolkitforanalyzingnanoporesequencedata,
+[63] C.Luo,D.Tsementzi,N.Kyrpides,T.Read,K.T.Konstantinidis,Directcomparisonsof Bioinformatics(2014)1–3(URLhttp://bioinformatics.oxfordjournals.org/cgi/doi/
+Illuminavs.Roche454sequencingtechnologiesonthesamemicrobialcommunity 10.1093/bioinformatics/btu555).
+DNAsample,PLoSOne7(2012)e30087(URLhttp://www.pubmedcentral.nih.gov/ [92] D.Branton,etal.,Thepotentialandchallengesofnanoporesequencing,Nat.
+articlerender.fcgi?artid=3277595&tool=pmcentrez&rendertype=abstract). Biotechnol.26(2008)1146–1153(URLhttp://www.nature.com/nbt/journal/v26/
+[64] K.J.Mckernan,etal.,Sequenceandstructuralvariationinahumangenomeuncov- n10/abs/nbt.1495.html).
+eredbyshort-read,massivelyparallelligationsequencingusingtwo-baseencoding, [93] J.Quick,A.R.Quinlan,N.J.Loman,Areferencebacterialgenomedatasetgeneratedon
+GenomeRes.19(2009)1527–1541(URLhttp://www.ncbi.nlm.nih.gov/pmc/ theMinIONportablesingle-moleculenanoporesequencer,GigaScience3(2014)
+articles/PMC2752135/http://genome.cshlp.org/content/19/9/1527). 1–6.
+
+8 J.M.Heather,B.Chain/Genomics107(2016)1–8
+[94] N.J.Loman,J.Quick,J.T.Simpson,Acompletebacterialgenomeassembleddenovo [97] PM,A,etal.,MinIONnanoporesequencingidentifiesthepositionandstructureofa
+usingonlynanoporesequencingdata,Nat.Methods(2015)11–14(URLhttp://dx. bacterialantibioticresistanceisland,Nat.Biotechnol.33(2014).
+doi.org/10.1038/nmeth.3444). [98] M.-A.Madoui,etal.,Genomeassemblyusingnanopore-guidedlonganderror-free
+[95] A.Kilianski,etal.,Bacterialandviralidentificationanddifferentiationbyamplicon DNAreads,BMCGenomics16(2015)1–11(URLhttp://www.biomedcentral.com/
+sequencing on the MinION nanopore sequencer, GigaScience 4 (2015) (URL 1471-2164/16/327).
+http://www.gigasciencejournal.com/content/4/1/12). [99] E.C.Hayden,Pint-sizedDNAsequencerimpressesfirstusers,Nature521(2015)
+[96] E.Karlsson,A.Lärkeryd,A.Sjödin,M.Forsman,P.Stenberg,Scaffoldingofabacterial 15–16.
+genomeusingMinIONnanoporesequencing,Sci.Rep.5(2015)11996(URLhttp://
+www.ncbi.nlm.nih.gov/pubmed/26149338http://www.nature.com/doifinder/10.
+1038/srep11996).

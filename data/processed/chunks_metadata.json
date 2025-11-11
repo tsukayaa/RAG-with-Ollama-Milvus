@@ -1,0 +1,35 @@
+{
+  "generated_at": "2025-11-08T12:00:56.599342Z",
+  "files": {
+    "Doc1_safe.txt": {
+      "chunk_file": "data\\processed\\chunks\\Doc1_safe.jsonl",
+      "num_chunks": 17
+    },
+    "Doc2_safe.txt": {
+      "chunk_file": "data\\processed\\chunks\\Doc2_safe.jsonl",
+      "num_chunks": 14
+    },
+    "Doc3_safe.txt": {
+      "chunk_file": "data\\processed\\chunks\\Doc3_safe.jsonl",
+      "num_chunks": 51
+    },
+    "Doc4(optional).txt": {
+      "chunk_file": "data\\processed\\chunks\\Doc4(optional).jsonl",
+      "num_chunks": 1
+    },
+    "Doc5_safe.txt": {
+      "chunk_file": "data\\processed\\chunks\\Doc5_safe.jsonl",
+      "num_chunks": 63
+    },
+    "Doc6_safe_compressed.txt": {
+      "chunk_file": "data\\processed\\chunks\\Doc6_safe_compressed.jsonl",
+      "num_chunks": 50
+    },
+    "Doc7_safe.txt": {
+      "chunk_file": "data\\processed\\chunks\\Doc7_safe.jsonl",
+      "num_chunks": 96
+    }
+  },
+  "total_files": 7,
+  "total_chunks": 292
+}

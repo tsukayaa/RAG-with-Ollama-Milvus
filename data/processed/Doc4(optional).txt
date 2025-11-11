@@ -1,0 +1,50 @@
+Source: Doc4(optional).png
+ExtractedWithOCR: True
+
+GPr2
+
+GPTi
++ June 2018
+
++ first large-scale language model
++ 110 million parameters
+
+February 2019
+improved lang neration capabilities
+support for conditional text generation
+
+1.5 billion paran
+
+GPT 3.5 + June 2020
++ March 2022 é + improved language generation capabilities
++ improved language g f + better understanding and ability to translate
+capabilities > and summarize
++ faster response, longer output, 175 billion parameters
+with ability to complete a text
++ 175 billion parameters
+GPTS
++ expected 2024
+further increase in model size
+‘enhanced understanding of multiple
+languages
+improved fine-tuning capabilities
+increased contextual awareness
++ potential incorporation of domain.
+
+GPT 4
+
+March 2023
+performing tasks in
+‘multiple language
+logical reasoning
+powerful plugin
+capability
+
+limited by
+hallucination, biased
+training, and
+sycophancy
+
+I trillion parameters
+
+specific knowledge

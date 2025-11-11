@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+PRODID:-//Events Calendar//MySingle V7//KO
+VERSION:2.0
+CALSCALE:GREGORIAN
+METHOD:REQUEST
+BEGIN:VTIMEZONE
+TZID:Asia/Jakarta
+LAST-MODIFIED:20231222T233358Z
+TZURL:https://www.tzurl.org/zoneinfo-outlook/Asia/Jakarta
+X-LIC-LOCATION:Asia/Jakarta
+BEGIN:STANDARD
+TZNAME:WIB
+TZOFFSETFROM:+0700
+TZOFFSETTO:+0700
+DTSTART:19700101T000000
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+DTSTAMP:20251028T061356Z
+UID:20251024T0756518121840-SCH@KnoxPortal
+CREATED:20251024T075651Z
+LAST-MODIFIED:20251028T061356Z
+STATUS:TENTATIVE
+LOCATION:https://meet.google.com/fic-mmbj-baq
+DTEND;TZID=Asia/Jakarta:20251030T170000
+PRIORITY:5
+CLASS:PUBLIC
+DTSTART;TZID=Asia/Jakarta:20251030T160000
+SUMMARY:[User Interview] AI Software Engineer - Samsung Research Indonesia
+DESCRIPTION:Dear Muhammad\nYudansyah\,\nWe\nwould like to invite you for theinterview\,\nkindly find the\nschedule\nbelow:\nDate\n: Thursday\, 30th\n  October 2025\nTime\n: 4pm\nType\n: Online interview\nWhere\n: Google meet\nPlease find the link\n: https://meet.google.com/fic-mmbj-baq\n\n\nTo learn more about SRIN please check our\nwebsite on : https://www.samsung.com/id/srin/\nRemarks:\nBe careful not to disclose the trade\nsecrets of your current or previous \n\nemployer throughout the\nhiring process.\nMake sure\nyour CV does not contain the business secrets of the company\n\nyou are\ncurrently working for or have worked in the\npast.\nThank\nyou and good luck!\nWarm\nregards\,\n\nPeople- SRIN\n\nSAMSUNG ELECTRONICS
+ORGANIZER;CN=HRD SRIN:mailto:srin_hrd@samsung.com
+X-MYSINGLE-SCH-ID:SCH202510240756511561424650
+X-MYSINGLE-CAL-ID:CALM140813075021C102253
+X-MICROSOFT-CDO-ALLDAYEVENT:FALSE
+TRANSP:OPAQUE
+SEQUENCE:0
+ATTENDEE;CN="HRD SRIN/Staff/Management Support G/삼성전자";PARTSTAT=ACCEPTED;ROLE=CHAIR;RSVP=TRUE;CUTYPE=INDIVIDUAL:mailto:srin_hrd@samsung.com
+ATTENDEE;CN=m.yudansyah@gmail.com;PARTSTAT=NEEDS-ACTION;ROLE=REQ-PARTICIPANT;RSVP=TRUE;CUTYPE=INDIVIDUAL:mailto:m.yudansyah@gmail.com
+ATTENDEE;CN="Stanley Marvin//AI P ∕SRIN/삼성전자";PARTSTAT=NEEDS-ACTION;ROLE=REQ-PARTICIPANT;RSVP=TRUE;CUTYPE=INDIVIDUAL:mailto:stanley.m@samsung.com
+ATTENDEE;CN="Muchlisin Adi Saputra//AI P ∕SRIN/삼성전자";PARTSTAT=NEEDS-ACTION;ROLE=REQ-PARTICIPANT;RSVP=TRUE;CUTYPE=INDIVIDUAL:mailto:muchlisin.a@samsung.com
+ATTENDEE;CN="Muhammad Faiz Amir Aththufail//AI P ∕SRIN/삼성전자";PARTSTAT=NEEDS-ACTION;ROLE=REQ-PARTICIPANT;RSVP=TRUE;CUTYPE=INDIVIDUAL:mailto:faiz.amir@samsung.com
+ATTENDEE;CN="Siti Ariyanti//People P ∕SRIN/삼성전자";PARTSTAT=NEEDS-ACTION;ROLE=REQ-PARTICIPANT;RSVP=TRUE;CUTYPE=INDIVIDUAL:mailto:s.ariyanti@samsung.com
+END:VEVENT
+END:VCALENDAR
